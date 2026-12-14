@@ -1,0 +1,56 @@
+/* Estilo Casa Lino: nórdico (blanco, liviano, aire, madera y salvia). */
+/* =========================================================
+   DECO — nórdico: blanco, liviano, aire, madera y salvia, nada torcido
+   ========================================================= */
+[data-tema="dec"]{
+  --papel:#fbfaf7; --texto:#23262a; --suave:#80848a; --linea:rgba(35,38,42,.1);
+  --display:"Manrope",system-ui,sans-serif; --cuerpo:"Manrope",system-ui,sans-serif; --mono:"IBM Plex Mono",ui-monospace,monospace;
+  --tit-peso:200; --tit-esp:-.04em; --tit-caja:none; --r:4px; --r-grande:6px; --btn-r:2px; --madera:#c9b291;
+}
+[data-tema="dec"] .hero{min-height:min(84vh,760px)}
+[data-tema="dec"] .hero h1{font-size:clamp(3.2rem,7.6vw,7rem);font-weight:200}
+[data-tema="dec"] .hero h1 em{font-style:normal;color:var(--acento);font-weight:400}
+[data-tema="dec"] h2{font-size:clamp(2.2rem,4.4vw,3.6rem)}
+[data-tema="dec"] h3{font-weight:300}
+[data-tema="dec"] .etq{color:var(--suave);letter-spacing:.24em}
+[data-tema="dec"] .btn{font-weight:400;padding:15px 26px;letter-spacing:.02em}
+[data-tema="dec"] .btn-osc{background:var(--texto)}
+[data-tema="dec"] .btn-borde{border-color:var(--texto);background:transparent}
+[data-tema="dec"] .hero-collage figure{transform:none!important;box-shadow:none}
+[data-tema="dec"] .hero-collage .f0{inset:0 30% 0 0}
+[data-tema="dec"] .hero-collage .f1{width:27%;aspect-ratio:3/4;right:0;top:0}
+[data-tema="dec"] .hero-collage .f2{width:27%;aspect-ratio:3/4;right:0;top:auto;bottom:0}
+[data-tema="dec"] .hero-sello{border-radius:2px;box-shadow:none;border:1px solid var(--linea);left:16px;bottom:16px}
+[data-tema="dec"] .cinta{background:transparent;border-color:var(--linea)}
+[data-tema="dec"] .cinta-pista{gap:80px;animation-duration:60s}
+[data-tema="dec"] .cinta-pista span{font-weight:300;color:var(--suave)}
+[data-tema="dec"] .cinta-pista span::before{content:"—";color:var(--madera);font-weight:300}
+[data-tema="dec"] .cat-nuevo,[data-tema="dec"] .cat-carru,[data-tema="dec"] .cat-flip,[data-tema="dec"] .cat-fichas{background:#f1efea}
+[data-tema="dec"] .tile,[data-tema="dec"] .ftile{transform:none!important;box-shadow:none;background:#fbfaf7;border-radius:4px}
+[data-tema="dec"] .tile img{-webkit-mask-image:none;mask-image:none;border-radius:2px;width:86%;height:74%}
+[data-tema="dec"] .tile-word,[data-tema="dec"] .fondo-word,[data-tema="dec"] .flip-words span,[data-tema="dec"] .ftile-cinta{font-weight:200;text-transform:none;letter-spacing:-.04em}
+[data-tema="dec"] .tile-word{-webkit-text-stroke:0;color:rgba(255,255,255,.9);text-shadow:none}
+[data-tema="dec"] .tile-glow{background:radial-gradient(closest-side,rgba(201,178,145,.6),transparent)}
+[data-tema="dec"] .tile .tile-cta,[data-tema="dec"] .pill,[data-tema="dec"] .chip{border-radius:2px}
+@media (hover:hover) and (pointer:fine){[data-tema="dec"] .abanico .tile:hover{transform:translateY(-6px)!important}[data-tema="dec"] .ftile:hover{transform:none!important}}
+[data-tema="dec"] .cc-slide{border-radius:2px;box-shadow:none}
+[data-tema="dec"] .prod{border:0;border-radius:0;background:transparent}
+[data-tema="dec"] .prod-img{aspect-ratio:4/5;border-radius:2px}
+[data-tema="dec"] .prod h3{font-weight:400}
+[data-tema="dec"] .sello{background:var(--papel);color:var(--texto);border-radius:2px}
+@media (hover:hover) and (pointer:fine){[data-tema="dec"] .prod:hover{box-shadow:none;transform:none}}
+[data-tema="dec"] .sec-gris{background:#f1efea}
+[data-tema="dec"] .plan{background:#e7e2d8;color:var(--texto)}
+[data-tema="dec"] .plan-txt p{color:var(--suave)}
+[data-tema="dec"] .plan-txt .etq{color:var(--suave);opacity:1}
+[data-tema="dec"] .plan-form{background:#fbfaf7;border-color:var(--linea)}
+[data-tema="dec"] .plan-form select{background:#fff;color:var(--texto);border-color:var(--linea)}
+[data-tema="dec"] .plan-estado .chip{color:var(--texto);border-color:var(--linea)}
+[data-tema="dec"] .plan-estado .chip[aria-pressed="true"]{background:var(--texto);color:#fff}
+[data-tema="dec"] .plan .btn-osc{background:var(--texto);color:#fff}
+[data-tema="dec"] .plan .mini{color:var(--suave)!important}
+[data-tema="dec"] .redes{background:#e7e2d8;color:var(--texto)}
+[data-tema="dec"] .redes p,[data-tema="dec"] .redes .etq{color:var(--suave)}
+[data-tema="dec"] .redes .btn-borde{color:var(--texto);border-color:var(--texto)}
+[data-tema="dec"] .pie{background:#23262a}
+[data-tema="dec"] .faq summary{font-weight:400}

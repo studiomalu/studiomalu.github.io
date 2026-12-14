@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tueste Lento · Café de especialidad en Palermo</title>
+<meta name="description" content="Café de especialidad tostado en el local. Espresso, filtrados y pastelería propia. Palermo, CABA.">
+<link rel="stylesheet" href="../comun/base.css">
+<link rel="stylesheet" href="../comun/v2.css">
+<style>
+  :root { --bg:#13100d; --ink:#efe7da; --acc:#d9a25f; --fd:"Instrument Serif", Georgia, serif; --fb:"Hanken Grotesk", system-ui, sans-serif; --r:4px; }
+  h1, h2, h3 { font-weight:400; letter-spacing:-.025em; }
+  .top { color:#efe7da; }
+  .top .marca { font:400 1.5rem/1 var(--fd); font-style:italic; }
+  .top .btn { padding:.6rem 1.1rem; font-size:.86rem; }
+  /* Banners sobrios (3 versiones para elegir: A, B, C) */
+  .hero { position:relative; min-height:100svh; display:grid; align-items:center; overflow:hidden; isolation:isolate; }
+  .hero-fondo { position:absolute; inset:0; width:100%; max-width:none; height:100%; transform:scale(1.06); object-fit:cover; z-index:-2; filter:saturate(.95) brightness(.85); }
+  .hero::before { content:""; position:absolute; inset:0; z-index:-1; background:radial-gradient(120% 90% at 30% 40%,#13100d33,#13100daa); }
+  .hero-in { width:100%; max-width:1360px; margin:0 auto; padding:7.5rem clamp(1rem,4vw,3.5rem) 3.5rem; display:grid; grid-template-columns:1.1fr .9fr; gap:clamp(1rem,2.5vw,2rem); align-items:stretch; }
+  .vidrio { position:relative; display:grid; align-content:end; gap:1.4rem; padding:clamp(1.8rem,4vw,3.6rem); border-radius:28px; color:#13100d;
+    background:linear-gradient(135deg,#f6efe4cc,#efe7da99); backdrop-filter:blur(22px) saturate(1.3); -webkit-backdrop-filter:blur(22px) saturate(1.3);
+    border:1px solid #ffffff80; box-shadow:inset 0 1px 0 #ffffffb3, inset 0 -1px 0 #ffffff33, 0 40px 80px -40px #000c; overflow:hidden; }
+  .vidrio::before { content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none;
+    background:linear-gradient(115deg,#ffffff59 0%,transparent 32%,transparent 70%,#ffffff26 100%); }
+  .vidrio > * { position:relative; }
+  .vidrio .eyebrow { color:#9a5d1f; }
+  .vidrio h1 { font-size:clamp(4rem,8.4vw,8.4rem); line-height:.82; letter-spacing:-.045em; }
+  .vidrio h1 i { color:#9a5d1f; }
+  .vidrio p { max-width:36ch; color:#4a3d30; font-size:1.08rem; }
+  .vidrio .meta { display:flex; gap:2rem; flex-wrap:wrap; border-top:1px solid #13100d22; padding-top:1.2rem; margin-top:.6rem; color:#4a3d30; }
+  .taza { position:relative; margin:0; border-radius:28px; overflow:hidden; aspect-ratio:1; align-self:center; border:1px solid #ffffff55;
+    box-shadow:0 40px 80px -40px #000d; }
+  .taza img { width:100%; height:100%; object-fit:cover; }
+  .taza figcaption { position:absolute; left:1rem; bottom:1rem; padding:.5rem .8rem; border-radius:999px; color:#13100d;
+    background:#f6efe4b3; backdrop-filter:blur(10px); -webkit-backdrop-filter:blur(10px); }
+  .acc { display:flex; gap:.7rem; flex-wrap:wrap; }
+  .btn.claro { background:#13100d; color:#efe7da; }
+  .btn.linea { background:transparent; color:inherit; box-shadow:inset 0 0 0 1.5px currentColor; }
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))) { .vidrio { background:#efe7daf0; } }
+  @media (max-width:860px){ .hero-in { grid-template-columns:1fr; padding-top:6rem; } .taza { order:-1; aspect-ratio:4/3; } }
+  .carta { display:grid; grid-template-columns:1fr 1.15fr; gap:clamp(2rem,6vw,6rem); align-items:start; }
+  .carta .fotos { position:sticky; top:6rem; display:grid; grid-template-columns:1fr 1fr; gap:10px; }
+  .carta .fotos img { width:100%; aspect-ratio:3/4; object-fit:cover; border-radius:var(--r); }
+  .carta .fotos img:first-child { grid-column:span 2; aspect-ratio:16/10; }
+  .grupo { margin-top:2.6rem; }
+  .grupo h3 { font-size:2.2rem; font-style:italic; color:var(--acc); margin-bottom:.6rem; }
+  .item { display:grid; grid-template-columns:1fr auto; gap:.2rem 1rem; padding:1rem 0; border-bottom:1px solid #efe7da1f; }
+  .item b { font-weight:600; } .item small { grid-column:1; color:var(--muted); font-size:.9rem; } .item span { font-variant-numeric:tabular-nums; }
+  .origen { display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:#efe7da22; border:1px solid #efe7da22; margin-top:2.4rem; }
+  .origen > div { background:var(--bg); padding:1.6rem; }
+  .origen h4 { font:400 2rem/1 var(--fd); margin:.8rem 0 .6rem; }
+  .origen p { color:var(--muted); font-size:.92rem; }
+  .medidor { height:4px; background:#efe7da1a; margin-top:1rem; } .medidor i { display:block; height:100%; background:var(--acc); }
+  .cierre { display:grid; grid-template-columns:1.2fr 1fr; min-height:80vh; }
+  .cierre img { width:100%; height:100%; object-fit:cover; }
+  .cierre .txt { padding:clamp(2rem,6vw,5rem); display:grid; align-content:center; gap:1.4rem; background:#efe7da; color:#13100d; }
+  .cierre h2 { font-size:clamp(2.6rem,5.5vw,5rem); }
+  .horas { list-style:none; font-size:.95rem; } .horas li { display:flex; justify-content:space-between; border-bottom:1px solid #13100d1f; padding:.5rem 0; }
+  #abierto.no::before { background:#d66; }
+  @media (max-width:860px){ .carta, .cierre { grid-template-columns:1fr; } .carta .fotos { position:static; } .origen { grid-template-columns:1fr; } .cierre img { height:50vh; } }
+</style>
+<script src="../comun/fx2.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="marca" href="#">Tueste Lento</a>
+  <nav><a href="#carta">Carta</a><a href="#origen">Orígenes</a><a href="#visitanos">Visitanos</a></nav>
+  <a class="btn" href="https://wa.me/5491100000000?text=Hola%20Tueste%20Lento%2C%20quiero%20pedir%20caf%C3%A9%20en%20grano">Café en grano</a>
+</header>
+
+<section id="hero" class="hero">
+  <img class="hero-fondo" src="img/granos2.jpg" alt="" fetchpriority="high">
+  <div class="hero-in">
+    <div class="vidrio">
+      <p class="eyebrow">Café de especialidad · Palermo</p>
+      <h1>Tueste<br><i>lento.</i></h1>
+      <p>Tostamos cada martes en el local. Del grano a la taza en menos de 15 días.</p>
+      <div class="acc"><a class="btn claro" href="#carta">Ver la carta</a><a class="btn linea" href="#visitanos">Cómo llegar</a></div>
+      <div class="meta mono"><span class="estado-txt">—</span><span>Honduras 4800</span></div>
+    </div>
+    <figure class="taza"><img src="img/latte2.jpg" alt="Latte con arte en la espuma sobre una mesa de madera"><figcaption class="mono">Tostado el martes</figcaption></figure>
+  </div>
+</section>
+
+<section id="carta" class="pad"><div class="wrap carta">
+  <div class="fotos">
+    <img src="img/barista.jpg" alt="Barista sirviendo un café" loading="lazy">
+    <img src="img/maquina.jpg" alt="Máquina de espresso" loading="lazy">
+    <img src="img/latte2.jpg" alt="Latte con arte en la espuma" loading="lazy">
+  </div>
+  <div>
+    <p class="eyebrow">Carta</p>
+    <h2 class="rv" style="margin-top:.8rem">Poca carta,<br><i>todo bien hecho.</i></h2>
+    <div class="grupo rv"><h3>Espresso</h3>
+      <div class="item"><b>Espresso</b><span>$ 2.900</span><small>Doble, 18 g. Blend de la casa.</small></div>
+      <div class="item"><b>Cortado</b><span>$ 3.200</span><small>Con leche texturizada.</small></div>
+      <div class="item"><b>Flat white</b><span>$ 4.100</span><small>Doble ristretto, leche entera.</small></div>
+      <div class="item"><b>Latte</b><span>$ 4.300</span><small>Con leche de avena sin cargo.</small></div>
+    </div>
+    <div class="grupo rv"><h3>Filtrados</h3>
+      <div class="item"><b>V60</b><span>$ 4.800</span><small>De origen. Preguntá cuál está hoy.</small></div>
+      <div class="item"><b>Chemex para dos</b><span>$ 8.200</span><small>500 ml, para compartir.</small></div>
+      <div class="item"><b>Cold brew</b><span>$ 4.500</span><small>18 h en frío. Con tónica, $ 5.200.</small></div>
+    </div>
+    <div class="grupo rv"><h3>Para acompañar</h3>
+      <div class="item"><b>Medialuna de manteca</b><span>$ 1.600</span><small>Horneadas a las 8 y a las 16.</small></div>
+      <div class="item"><b>Budín de limón y amapola</b><span>$ 3.400</span><small>La porción.</small></div>
+    </div>
+    <p class="mono" style="margin-top:1.4rem;opacity:.5">Precios de ejemplo</p>
+  </div>
+</div></section>
+
+<section id="origen" class="pad" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Orígenes de este mes</p>
+  <h2 class="rv" style="margin-top:.8rem;max-width:16ch">Tres cafés, tres maneras de amanecer.</h2>
+  <div class="origen rv">
+    <div><span class="mono">Colombia · Huila</span><h4>Chocolate y naranja</h4><p>Lavado, 1.700 m. Para espresso y cortado.</p><div class="medidor"><i style="width:55%"></i></div><p class="mono" style="margin-top:.5rem">Acidez media</p></div>
+    <div><span class="mono">Etiopía · Guji</span><h4>Durazno y jazmín</h4><p>Natural, 2.100 m. Para V60 y Chemex.</p><div class="medidor"><i style="width:85%"></i></div><p class="mono" style="margin-top:.5rem">Acidez alta</p></div>
+    <div><span class="mono">Brasil · Cerrado</span><h4>Maní y caramelo</h4><p>Pulpado, 1.100 m. Para leche.</p><div class="medidor"><i style="width:30%"></i></div><p class="mono" style="margin-top:.5rem">Acidez baja</p></div>
+  </div>
+</div></section>
+
+<section id="visitanos" class="cierre">
+  <img src="img/granos2.jpg" alt="Granos de café recién tostados" loading="lazy">
+  <div class="txt">
+    <p class="eyebrow" style="color:#9a5d1f">Visitanos</p>
+    <h2>Te esperamos con la máquina caliente.</h2>
+    <ul class="horas" id="horas"></ul>
+    <p><a class="btn" style="background:#13100d;color:#efe7da" href="https://wa.me/5491100000000?text=Hola%20Tueste%20Lento%2C%20quiero%20pedir%20caf%C3%A9%20en%20grano">Pedir café en grano por WhatsApp</a></p>
+  </div>
+</section>
+
+<footer class="pie"><div class="wrap"><span>Tueste Lento · Honduras 4800 (dirección de ejemplo)</span><span class="demo-tag">Demo de Studio malu · negocio de ejemplo</span><p class="creditos" id="creditos" style="flex-basis:100%"></p></div></footer>
+<div class="barra"><a class="btn" href="https://wa.me/5491100000000?text=Hola%20Tueste%20Lento">Escribinos por WhatsApp</a></div>
+
+<script>
+  // horario (lo carga la cafetería): [día 0=domingo, abre, cierra]
+  const H = [[1,'08:00','19:00'],[2,'08:00','19:00'],[3,'08:00','19:00'],[4,'08:00','19:00'],[5,'08:00','20:00'],[6,'09:00','20:00'],[0,'09:00','14:00']];
+  const dias = ['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'];
+  const min = h => { const [a, b] = h.split(':'); return +a * 60 + +b; };
+  const now = new Date(), m = now.getHours() * 60 + now.getMinutes(), hoy = H.find(h => h[0] === now.getDay());
+  const abierto = hoy && m >= min(hoy[1]) && m < min(hoy[2]);
+  document.querySelectorAll('.estado-txt').forEach(el => { el.textContent = abierto ? `● Abierto · hasta ${hoy[2]}` : '● Cerrado ahora'; });
+  document.getElementById('horas').replaceChildren(...H.map(([d, a, c]) => { const li = document.createElement('li');
+    const n = document.createElement('span'); n.textContent = dias[d]; const t = document.createElement('span'); t.textContent = `${a} a ${c}`;
+    if (d === now.getDay()) li.style.fontWeight = 700; li.append(n, t); return li; }));
+  FX2.creditos(document.getElementById('creditos')); FX2.aparecer(); FX2.barra();
+</script>
+</body>
+</html>

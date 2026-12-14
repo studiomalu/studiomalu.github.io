@@ -1,0 +1,38 @@
+{
+ "latte.jpg": {
+  "titulo": "File:Latte with caramel in Berkeley.JPG",
+  "autor": "Mercurywoodrose",
+  "licencia": "CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Latte_with_caramel_in_Berkeley.JPG"
+ },
+ "latte2.jpg": {
+  "titulo": "File:Flat white coffee at Sainsbury's, Chingford, London, England 3.jpg",
+  "autor": "Acabashi",
+  "licencia": "CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Flat_white_coffee_at_Sainsbury%27s,_Chingford,_London,_England_3.jpg"
+ },
+ "granos.jpg": {
+  "titulo": "File:Roasted coffee beans on the surface. 01.jpg",
+  "autor": "A S M Jobaer",
+  "licencia": "CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans_on_the_surface._01.jpg"
+ },
+ "granos2.jpg": {
+  "titulo": "File:Roasted coffee beans.jpg",
+  "autor": "MarkSweep",
+  "licencia": "Public domain",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg"
+ },
+ "barista.jpg": {
+  "titulo": "File:Barista prepares espresso at coffee shop.jpg",
+  "autor": "Shixart1985",
+  "licencia": "CC BY 2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Barista_prepares_espresso_at_coffee_shop.jpg"
+ },
+ "maquina.jpg": {
+  "titulo": "File:Barista preparing espresso in a cozy coffee shop during afternoon rush hour with warm lighting and relaxed ambiance.jpg",
+  "autor": "Shixart1985",
+  "licencia": "CC BY 2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Barista_preparing_espresso_in_a_cozy_coffee_shop_during_afternoon_rush_hour_with_warm_lighting_and_relaxed_ambiance.jpg"
+ }
+}

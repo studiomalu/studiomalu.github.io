@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Nácar · Perfumería importada</title>
+<meta name="description" content="Fragancias importadas originales, elegidas una por una. Envíos a todo el país.">
+<link rel="stylesheet" href="../../comun/fuentes.css">
+<link rel="stylesheet" href="estilo.css">
+<script src="../motor/productos.js" defer></script>
+<script src="../motor/tienda.js" defer></script>
+</head>
+<body data-tienda="t1" data-wa="5491150196418" data-nombre="Nácar">
+<p class="franja">Envíos a todo el país · 3 cuotas sin interés · 10% off por transferencia</p>
+<header class="cabecera">
+  <nav class="izq"><a href="#coleccion" data-filtro="Femenino">Ella</a><a href="#coleccion" data-filtro="Masculino">Él</a><a href="#coleccion" data-filtro="todos">Todo</a></nav>
+  <a href="#" class="marca">Nácar</a>
+  <div class="der"><a href="#como">Cómo comprar</a><button data-accion="abrir-carrito" class="bolsa">Bolsa <span data-contador hidden>0</span></button></div>
+</header>
+
+<main>
+<section class="hero">
+  <div class="hero-img"><img src="../../comun/productos/p15.jpg" alt="Jean Paul Gaultier La Belle"></div>
+  <div class="hero-txt">
+    <p class="sobre">Colección de verano</p>
+    <h1>Fragancias importadas, elegidas una por una.</h1>
+    <p>Originales, con su caja y su factura. Te asesoramos por WhatsApp antes de comprar.</p>
+    <a href="#coleccion" class="enlace">Ver la colección</a>
+  </div>
+</section>
+
+<section id="coleccion" class="coleccion">
+  <div class="barra-col">
+    <h2>La colección</h2>
+    <div class="filtros" role="group" aria-label="Filtrar">
+      <button data-filtro="todos" class="activo">Todo</button><button data-filtro="Femenino">Ella</button><button data-filtro="Masculino">Él</button>
+      <button data-filtro="Valentino">Valentino</button><button data-filtro="Jean Paul Gaultier">Gaultier</button><button data-filtro="Giorgio Armani">Armani</button>
+    </div>
+    <span id="resultados" class="cuenta"></span>
+  </div>
+  <div id="grilla" class="grilla"></div>
+  <template id="tpl-producto">
+    <article class="prod">
+      <a href="#" data-accion="ver" class="foto"><img data-campo="img" loading="lazy" src="" alt=""></a>
+      <p class="p-marca" data-campo="marca"></p>
+      <h3 data-campo="nombre"></h3>
+      <p class="p-tipo"><span data-campo="tipo"></span> · <span data-campo="ml"></span></p>
+      <p class="p-precio" data-campo="precio"></p>
+      <button data-accion="agregar" class="sumar">Agregar a la bolsa</button>
+    </article>
+  </template>
+</section>
+
+<section class="cita">
+  <p>“Un perfume se elige con tiempo. Por eso cada uno tiene su ficha, sus notas y alguien del otro lado para responderte.”</p>
+</section>
+
+<section id="como" class="como">
+  <h2>Cómo comprar</h2>
+  <ol>
+    <li><b>Elegí</b> tus fragancias y sumalas a la bolsa.</li>
+    <li><b>Enviá el pedido</b> por WhatsApp: te confirmamos stock y envío.</li>
+    <li><b>Pagá</b> con transferencia (10% off), tarjeta en 3 cuotas o Mercado Pago.</li>
+    <li><b>Recibilo</b> en tu casa, en 24 a 72 h hábiles.</li>
+  </ol>
+</section>
+</main>
+
+<footer class="pie">
+  <a href="#" class="marca">Nácar</a>
+  <p>Plantilla de tienda · MAZ Soluciones Inteligentes · Datos y fotos de ejemplo</p>
+</footer>
+
+<aside id="carrito" class="carrito" aria-label="Bolsa de compras">
+  <div class="car-cab"><h2>Tu bolsa</h2><button data-accion="cerrar-carrito" aria-label="Cerrar">Cerrar</button></div>
+  <p id="carrito-vacio" class="vacio">Todavía no elegiste nada.</p>
+  <ul id="carrito-items" class="items"></ul>
+  <template id="tpl-item">
+    <li class="item"><img data-campo="img" src="" alt=""><div><p data-campo="marca" class="p-marca"></p><p data-campo="nombre"></p>
+      <div class="cant"><button data-accion="restar" aria-label="Uno menos">−</button><span data-cant></span><button data-accion="sumar" aria-label="Uno más">+</button></div></div>
+      <p data-campo="precio"></p></li>
+  </template>
+  <div class="car-pie"><p>Total <span id="carrito-total"></span></p><a id="carrito-pedir" class="pedir" href="#" hidden>Enviar pedido por WhatsApp</a>
+    <small>Te confirmamos stock y envío antes de cobrarte.</small></div>
+</aside>
+<div class="velo" data-accion="cerrar-carrito"></div>
+
+<dialog id="ficha" class="ficha">
+  <button data-accion="cerrar-ficha" class="x" aria-label="Cerrar">×</button>
+  <img data-campo="img" src="" alt="">
+  <div>
+    <p class="p-marca" data-campo="marca"></p>
+    <h2 data-campo="nombre"></h2>
+    <p class="p-tipo"><span data-campo="tipo"></span> · <span data-campo="ml"></span> · <span data-campo="genero"></span></p>
+    <p data-campo="nota"></p>
+    <p class="p-precio" data-campo="precio"></p>
+    <p class="p-cuotas" data-campo="cuotas"></p>
+    <p class="p-cuotas" data-campo="transferencia"></p>
+    <button data-accion="agregar" class="sumar lleno">Agregar a la bolsa</button>
+  </div>
+</dialog>
+</body>
+</html>

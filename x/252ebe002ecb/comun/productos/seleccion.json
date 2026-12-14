@@ -1,0 +1,194 @@
+[
+ {
+  "id": 1,
+  "nombre": "VALENTINO UOMO BORN IN ROMA INTENSE – EDP 100ml",
+  "marca": "Valentino",
+  "genero": "Masculino",
+  "precio": 290000.0,
+  "img": "p1.jpg"
+ },
+ {
+  "id": 2,
+  "nombre": "VALENTINO UOMO BORN IN ROMA EAU DE TOILETTE 100 ML",
+  "marca": "Valentino",
+  "genero": "Masculino",
+  "precio": 260000.0,
+  "img": "p2.jpg"
+ },
+ {
+  "id": 3,
+  "nombre": "VALENTINO UOMO BORN IN ROMA YELLOW DREAM – EDT 100ml",
+  "marca": "Valentino",
+  "genero": "Masculino",
+  "precio": 260000.0,
+  "img": "p3.jpg"
+ },
+ {
+  "id": 4,
+  "nombre": "VALENTINO UOMO BORN IN ROMA GREEN STRAVAGANZA EDT  100 ML",
+  "marca": "Valentino",
+  "genero": "Masculino",
+  "precio": 250000.0,
+  "img": "p4.jpg"
+ },
+ {
+  "id": 5,
+  "nombre": "VALENTINO DONNA BORN IN ROMA CORAL FANTASY EAU DE PARFUM 100 ML",
+  "marca": "Valentino",
+  "genero": "Femenino",
+  "precio": 290000.0,
+  "img": "p5.jpg"
+ },
+ {
+  "id": 6,
+  "nombre": "VALENTINO DONNA BORN IN ROMA GREEN STRAVAGANZA EAU DE PARFUM 100 ML",
+  "marca": "Valentino",
+  "genero": "Femenino",
+  "precio": 290000.0,
+  "img": "p6.jpg"
+ },
+ {
+  "id": 7,
+  "nombre": "JEAN PAUL GAULTIER LE MALE EAU DE TOILETTE 125 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Masculino",
+  "precio": 220000.0,
+  "img": "p7.jpg"
+ },
+ {
+  "id": 9,
+  "nombre": "JEAN PAUL GAULTIER LE BEAU EAU DE TOILETTE 125 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Masculino",
+  "precio": 230000.0,
+  "img": "p9.jpg"
+ },
+ {
+  "id": 11,
+  "nombre": "JEAN PAUL GAULTIER LE MALE LE PARFUM EAU DE PARFUM INTENSE 125 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Masculino",
+  "precio": 230000.0,
+  "img": "p11.jpg"
+ },
+ {
+  "id": 12,
+  "nombre": "JEAN PAUL GAULTIER LE BEAU LE PARFUM EAU DE PARFUM INTENSE 125 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Masculino",
+  "precio": 250000.0,
+  "img": "p12.jpg"
+ },
+ {
+  "id": 13,
+  "nombre": "JEAN PAUL GAULTIER LE MALE ELIXIR PARFUM 125 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Masculino",
+  "precio": 270000.0,
+  "img": "p13.jpg"
+ },
+ {
+  "id": 14,
+  "nombre": "JEAN PAUL GAULTIER LE BEAU PARADISE GARDEN EAU DE PARFUM 125 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Masculino",
+  "precio": 230000.0,
+  "img": "p14.jpg"
+ },
+ {
+  "id": 15,
+  "nombre": "JEAN PAUL GAULTIER LA BELLE EAU DE PARFUM 100 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Femenino",
+  "precio": 230000.0,
+  "img": "p15.jpg"
+ },
+ {
+  "id": 16,
+  "nombre": "JEAN PAUL GAULTIER CLASSIQUE EAU DE TOILETTE 100 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Femenino",
+  "precio": 230000.0,
+  "img": "p16.jpg"
+ },
+ {
+  "id": 17,
+  "nombre": "JEAN PAUL GAULTIER DIVINE EAU DE PARFUM 100 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Femenino",
+  "precio": 270000.0,
+  "img": "p17.jpg"
+ },
+ {
+  "id": 18,
+  "nombre": "EAN PAUL GAULTIER LA BELLE PARADISE GARDEN EAU DE PARFUM 100 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Femenino",
+  "precio": 270000.0,
+  "img": "p18.jpg"
+ },
+ {
+  "id": 19,
+  "nombre": "JEAN PAUL GAULTIER GAULTIER DIVINE LE PARFUM 100 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Femenino",
+  "precio": 270000.0,
+  "img": "p19.jpg"
+ },
+ {
+  "id": 20,
+  "nombre": "JEAN PAUL GAULTIER GAULTIER DIVINE COUTURE EAU DE PARFUM 100 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Femenino",
+  "precio": 280000.0,
+  "img": "p20.jpg"
+ },
+ {
+  "id": 21,
+  "nombre": "JEAN PAUL GAULTIER SCANDAL POUR HOMME INTENSE EAU DE PARFUM 100 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Masculino",
+  "precio": 250000.0,
+  "img": "p21.jpg"
+ },
+ {
+  "id": 22,
+  "nombre": "JEAN PAUL GAULTIER SCANDAL POUR HOMME ELIXIR PARFUM 100 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Masculino",
+  "precio": 230000.0,
+  "img": "p22.jpg"
+ },
+ {
+  "id": 23,
+  "nombre": "JEAN PAUL GAULTIER SCANDAL POUR HOMME ABSOLU PARFUM 100 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Masculino",
+  "precio": 250000.0,
+  "img": "p23.jpg"
+ },
+ {
+  "id": 24,
+  "nombre": "JEAN PAUL GAULTIER SCANDAL EAU DE PARFUM FEMENINO 80 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Femenino",
+  "precio": 230000.0,
+  "img": "p24.jpg"
+ },
+ {
+  "id": 25,
+  "nombre": "JEAN PAUL GAULTIER SCANDAL ELIXIR PARFUM FEMENINO 80 ML",
+  "marca": "Jean Paul Gaultier",
+  "genero": "Femenino",
+  "precio": 250000.0,
+  "img": "p25.jpg"
+ },
+ {
+  "id": 29,
+  "nombre": "GIORGIO ARMANI ACQUA DI GIO EAU DE TOILETTE MASCULINO 100 ML",
+  "marca": "Giorgio Armani",
+  "genero": "Masculino",
+  "precio": 260000.0,
+  "img": "p29.jpg"
+ }
+]

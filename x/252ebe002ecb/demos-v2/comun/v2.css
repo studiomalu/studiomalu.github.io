@@ -1,0 +1,63 @@
+/* v2.css — piezas comunes de los demos v2 (fotos reales + efectos del reel). Va después de base.css */
+.hero-foto { position:relative; min-height:100svh; overflow:hidden; color:#fff; }
+.hero-foto > img, .hero-foto > canvas { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; display:block; }
+.grano::before { content:""; position:absolute; inset:-50%; z-index:3; pointer-events:none; opacity:.09;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.mono { font:500 .74rem/1.35 "JetBrains Mono", ui-monospace, monospace; letter-spacing:.06em; text-transform:uppercase; }
+.gigante { font-size:clamp(3.4rem, 13vw, 13rem); line-height:.82; letter-spacing:-.055em; }
+
+/* ACORDEÓN de fotos: tiras verticales que se estiran */
+.acordeon { display:flex; gap:6px; height:min(78vh, 720px); }
+.acordeon > * { position:relative; flex:1; min-width:0; overflow:hidden; border-radius:10px; cursor:pointer; color:#fff; text-decoration:none;
+  transition:flex .7s cubic-bezier(.2,.8,.2,1); }
+.acordeon > * img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:scale 1.2s cubic-bezier(.2,.8,.2,1), filter .5s; filter:saturate(.25) brightness(.7); }
+.acordeon > *::after { content:""; position:absolute; inset:0; background:linear-gradient(transparent 45%, #000c); }
+.acordeon > :is(:hover, :focus-visible, .on) { flex:5.5; }
+.acordeon > :is(:hover, :focus-visible, .on) img { filter:none; scale:1.04; }
+.acordeon .vert { position:absolute; z-index:2; left:50%; bottom:1.2rem; writing-mode:vertical-rl; rotate:180deg; translate:-50% 0; white-space:nowrap;
+  font:600 .8rem/1 "JetBrains Mono", monospace; letter-spacing:.14em; text-transform:uppercase; transition:opacity .3s; }
+.acordeon .info { position:absolute; z-index:2; left:1.4rem; right:1.4rem; bottom:1.3rem; opacity:0; translate:0 12px; transition:opacity .4s .15s, translate .4s .15s; }
+.acordeon > :is(:hover, :focus-visible, .on) .info { opacity:1; translate:0 0; }
+.acordeon > :is(:hover, :focus-visible, .on) .vert { opacity:0; }
+@media (max-width:760px){
+  .acordeon { flex-direction:column; height:auto; }
+  .acordeon > * { flex:none; height:74px; transition:height .6s cubic-bezier(.2,.8,.2,1); }
+  .acordeon > :is(:hover, :focus-visible, .on) { height:360px; }
+  .acordeon .vert { writing-mode:horizontal-tb; rotate:none; translate:none; left:1.2rem; bottom:auto; top:50%; margin-top:-.4rem; }
+}
+
+/* ANTES / DESPUÉS */
+.ba { position:relative; overflow:hidden; touch-action:pan-y; user-select:none; cursor:ew-resize; --x:50%; }
+.ba > .ba-a, .ba > .ba-b { position:absolute; inset:0; }
+.ba > .ba-b { clip-path:inset(0 0 0 var(--x)); }
+.ba :is(img, canvas) { width:100%; height:100%; object-fit:cover; display:block; }
+.ba-h { position:absolute; top:0; bottom:0; left:var(--x); width:2px; translate:-1px 0; background:#fff; border:0; z-index:3; cursor:ew-resize; }
+.ba-h::after { content:"↔"; position:absolute; top:50%; left:50%; translate:-50% -50%; width:46px; height:46px; border-radius:50%;
+  background:#fff; color:#111; display:grid; place-items:center; font-size:1.1rem; box-shadow:0 6px 24px #0006; }
+.ba .tag { position:absolute; z-index:2; top:1rem; padding:.35rem .6rem; border-radius:6px; background:#000a; color:#fff; }
+
+/* BOTÓN VENOM: el goo va detrás (con filtro) y el texto arriba, nítido */
+.venom { position:relative; display:inline-block; }
+.venom svg.f { position:absolute; width:0; height:0; }
+.venom .goo { position:absolute; inset:-280px; filter:url(#goo); pointer-events:none; }
+.venom .goo > .pill { position:absolute; inset:280px; border-radius:999px; background:var(--venom, #c6ff00); }
+.venom .goo > i { position:absolute; left:0; top:0; border-radius:50%; background:var(--venom, #c6ff00); }
+.venom > a { position:relative; z-index:2; display:inline-flex; align-items:center; gap:.6rem; padding:1.15rem 2rem; border-radius:999px;
+  color:#0b0b0b; font:700 1.05rem/1 var(--fd); text-decoration:none; letter-spacing:-.01em; }
+
+/* ÓRBITA (galería en espiral) */
+.orbita { position:relative; height:100svh; min-height:620px; overflow:hidden; }
+.orbita [data-orb] { position:absolute; left:50%; top:50%; width:clamp(96px, 13vw, 190px); aspect-ratio:3/4; border-radius:8px; overflow:hidden;
+  box-shadow:0 18px 40px -18px #0009; will-change:transform; }
+.orbita [data-orb] img { width:100%; height:100%; object-fit:cover; }
+.orbita .centro { position:absolute; inset:0; display:grid; place-items:center; text-align:center; z-index:60; pointer-events:none; }
+
+/* ETIQUETAS sobre una foto (vista "explotada" 2D) */
+.anot { position:absolute; z-index:4; display:flex; align-items:center; gap:.6rem; opacity:0; transition:opacity .5s, translate .6s cubic-bezier(.2,.8,.2,1); }
+.anot.in { opacity:1; }
+.anot::before { content:""; width:10px; height:10px; border-radius:50%; background:var(--acc); box-shadow:0 0 0 5px color-mix(in oklab, var(--acc) 35%, transparent); flex:none; }
+.anot span { background:#fff; color:#111; padding:.45rem .7rem; border-radius:6px; font-size:.86rem; line-height:1.25; box-shadow:0 10px 30px -12px #0008; }
+.anot b { display:block; font-family:var(--fd); font-size:1rem; }
+
+.creditos { font-size:.72rem; opacity:.65; line-height:1.6; }
+.creditos a { text-decoration:none; } .creditos a:hover { text-decoration:underline; }

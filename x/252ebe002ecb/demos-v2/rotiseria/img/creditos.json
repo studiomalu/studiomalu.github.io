@@ -1,0 +1,38 @@
+{
+ "guiso.jpg": {
+  "titulo": "File:Guiso de lentejas argentino con chorizo.jpg",
+  "autor": "Horacio Cambeiro",
+  "licencia": "CC BY-SA 3.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Guiso_de_lentejas_argentino_con_chorizo.jpg"
+ },
+ "noquis.jpg": {
+  "titulo": "File:Plato de ñoquis argentinos.jpg",
+  "autor": "Horacio Cambeiro",
+  "licencia": "CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Plato_de_%C3%B1oquis_argentinos.jpg"
+ },
+ "tarta.jpg": {
+  "titulo": "File:Tarta pascualina de verduras típica de Argentina.jpg",
+  "autor": "Horacio Cambeiro",
+  "licencia": "CC BY-SA 4.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Tarta_pascualina_de_verduras_t%C3%ADpica_de_Argentina.jpg"
+ },
+ "mila2.jpg": {
+  "titulo": "File:Milanesa napolitana (2).jpg",
+  "autor": "Marcelo Teson from Los Angeles, CA, USA",
+  "licencia": "CC BY 2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Milanesa_napolitana_(2).jpg"
+ },
+ "mila.jpg": {
+  "titulo": "File:Milanesa napolitana con papas fritas rodajas de tomate y orégano.jpg",
+  "autor": "www.flickr.com/photos/viajescangrejo/",
+  "licencia": "CC BY 2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Milanesa_napolitana_con_papas_fritas_rodajas_de_tomate_y_or%C3%A9gano.jpg"
+ },
+ "empanadas.jpg": {
+  "titulo": "File:Empanadas salteñas.jpg",
+  "autor": "travelwayoflife",
+  "licencia": "CC BY-SA 2.0",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Empanadas_salte%C3%B1as.jpg"
+ }
+}

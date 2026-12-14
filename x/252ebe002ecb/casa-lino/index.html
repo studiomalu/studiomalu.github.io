@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; script-src 'self' 'unsafe-inline'; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; script-src 'self'; connect-src 'none'; frame-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Casa Lino · Muebles y deco (demo Studio malu)</title>
+<meta name="description" content="Muebles de fabricación propia y deco. Demo de Studio malu.">
+<meta property="og:title" content="Casa Lino · Muebles y deco">
+<meta property="og:description" content="Muebles de fabricación propia, con envío y armado incluido.">
+<meta property="og:image" content="og.jpg">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link id="fuentes" rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;600&family=IBM+Plex+Mono:wght@400&display=swap">
+<link rel="stylesheet" href="estilos.css">
+<link rel="stylesheet" href="temas.css">
+</head>
+<body data-tema="dec">
+<a class="saltar" href="#catalogo">Ir al catálogo</a>
+
+
+<header class="cab" id="cab">
+  <a class="marca" href="#inicio" id="marca"></a>
+  <nav class="nav" aria-label="Principal">
+    <a href="#catalogo">Catálogo</a>
+    <a href="#destacados">Destacados</a>
+    <a href="#plan" id="nav-plan">Plan</a>
+    <a href="#comparar">Comparar</a>
+    <a href="#preguntas">Preguntas</a>
+  </nav>
+  <button class="carrito-btn" id="abrir-carrito" aria-label="Abrir carrito">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 7h12l-1 13H7L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+    <span class="carrito-n" id="carrito-n">0</span>
+  </button>
+</header>
+
+<main id="inicio">
+  <section class="hero" aria-roledescription="carrusel" aria-label="Novedades">
+    <div class="hero-txt">
+      <p class="etq" id="hero-etq"></p>
+      <h1 id="hero-titulo"></h1>
+      <p class="hero-bajada" id="hero-bajada"></p>
+      <div class="hero-acc">
+        <a class="btn btn-osc" href="#catalogo">Ver catálogo <span aria-hidden="true">→</span></a>
+        <a class="btn btn-borde" href="#comparar">¿Cuál me conviene?</a>
+      </div>
+      <div class="hero-puntos" id="hero-puntos" role="tablist" aria-label="Elegir diapositiva"></div>
+    </div>
+    <div class="hero-collage" id="hero-collage" aria-hidden="true"></div>
+  </section>
+
+  <div class="cinta" aria-label="Beneficios"><div class="cinta-pista" id="cinta"></div></div>
+
+  <section class="sec" id="catalogo">
+    <div class="sec-cab">
+      <div><p class="etq">Catálogo</p><h2>Explorá por categoría</h2></div>
+      <p class="sec-nota" id="cat-nota"></p>
+    </div>
+    <div class="bento" id="bento"></div>
+  </section>
+
+  <section class="sec" id="destacados">
+    <div class="sec-cab">
+      <div><p class="etq">Destacados</p><h2>Lo que más sale esta semana</h2></div>
+      <a class="btn btn-borde" href="#catalogo">Ver todo <span aria-hidden="true">→</span></a>
+    </div>
+    <div class="grilla" id="grilla"></div>
+  </section>
+
+  <section class="sec sec-gris" id="elegido">
+    <div class="sec-cab"><div><p class="etq">Configurá</p><h2>Elegilo a tu manera</h2></div>
+      <p class="sec-nota">Tocá un color o una opción y mirá el precio al instante.</p></div>
+    <div class="config" id="config"></div>
+  </section>
+
+  <section class="sec" id="plan">
+    <div class="plan" id="plan-caja"></div>
+  </section>
+
+  <section class="sec" id="comparar">
+    <div class="sec-cab"><div><p class="etq">Comparador</p><h2>¿Cuál te conviene?</h2></div>
+      <p class="sec-nota">Elegí dos y compará lo que importa.</p></div>
+    <div class="comp-chips" id="comp-chips"></div>
+    <div class="comp-tabla" id="comp-tabla"></div>
+  </section>
+
+  <section class="sec">
+    <div class="redes" id="redes"></div>
+  </section>
+
+  <section class="sec" id="preguntas">
+    <div class="faq-wrap">
+      <div><p class="etq">Preguntas frecuentes</p><h2>Resolvelo acá mismo</h2>
+        <p class="sec-nota">Si algo queda afuera, escribinos y te respondemos al toque.</p></div>
+      <div class="faq" id="faq"></div>
+    </div>
+  </section>
+</main>
+
+<footer class="pie" id="pie"></footer>
+
+<a class="wa" id="wa" href="#" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Zm4.7 12.4c-.2.6-1.2 1.1-1.7 1.2-.4 0-1 .1-3.2-.8-2.7-1.1-4.4-3.9-4.5-4-.1-.2-1.1-1.4-1.1-2.7s.7-1.9.9-2.2c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.1-.3.3-.1.6.2.3.7 1.2 1.6 2 1.1 1 2 1.3 2.3 1.4.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l2 .9c.3.2.5.2.5.4.1.1.1.7-.1 1.3Z"/></svg>
+</a>
+
+<div class="velo" id="velo" hidden></div>
+<aside class="carrito" id="carrito" aria-label="Carrito" aria-hidden="true">
+  <div class="carrito-cab"><h2>Tu pedido</h2><button class="x" id="cerrar-carrito" aria-label="Cerrar carrito">✕</button></div>
+  <ul class="carrito-lista" id="carrito-lista"></ul>
+  <div class="carrito-pie">
+    <div class="carrito-total"><span>Total</span><strong id="carrito-total">—</strong></div>
+    <p class="carrito-transf" id="carrito-transf"></p>
+    <a class="btn btn-osc btn-lleno" id="carrito-enviar" href="#" target="_blank" rel="noopener noreferrer">Enviar pedido por WhatsApp</a>
+    <p class="mini">Es una demo: el pedido se arma como mensaje, no se cobra nada.</p>
+  </div>
+</aside>
+
+<div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+<script src="datos.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

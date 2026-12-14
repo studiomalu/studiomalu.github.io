@@ -1,0 +1,68 @@
+/* base.css — común a los demos de rubros. Cada página define sus tokens en :root */
+@import url(fuentes.css);
+:root { --bg:#fff; --ink:#111; --acc:#f2770c; --sup:#eee; --muted:color-mix(in oklab, var(--ink) 60%, var(--bg));
+        --fd:"Fraunces", Georgia, serif; --fb:"Hanken Grotesk", system-ui, sans-serif; --r:14px; --max:1200px; }
+* { box-sizing:border-box; margin:0; padding:0; }
+html.lenis, html.lenis body { height:auto; }
+.lenis.lenis-smooth { scroll-behavior:auto !important; }
+body { background:var(--bg); color:var(--ink); font:400 17px/1.55 var(--fb); -webkit-font-smoothing:antialiased; }
+img { max-width:100%; display:block; }
+a { color:inherit; }
+.wrap { width:min(var(--max), 100% - 2*clamp(1.1rem, 4vw, 3rem)); margin-inline:auto; }
+h1, h2, h3 { font-family:var(--fd); line-height:1; letter-spacing:-.02em; font-weight:600; }
+h2 { font-size:clamp(2rem, 4.6vw, 3.6rem); }
+.eyebrow { font:600 .74rem/1 "JetBrains Mono", ui-monospace, monospace; letter-spacing:.14em; text-transform:uppercase; color:var(--acc); }
+.lead { font-size:clamp(1.05rem, 1.6vw, 1.25rem); color:var(--muted); max-width:46ch; }
+section { position:relative; }
+.pad { padding-block:clamp(4.5rem, 11vw, 9rem); }
+
+/* barra de arriba */
+.top { position:fixed; inset:0 0 auto; z-index:20; display:flex; align-items:center; justify-content:space-between;
+       padding:.9rem clamp(1.1rem, 4vw, 3rem); mix-blend-mode:normal; }
+.top .marca { font:700 1.1rem/1 var(--fd); text-decoration:none; letter-spacing:-.01em; }
+.top nav { display:flex; gap:1.6rem; font-size:.9rem; }
+.top nav a { text-decoration:none; opacity:.8; } .top nav a:hover { opacity:1; }
+.top { transition:background .3s, color .3s; }
+.top.solid { background:color-mix(in oklab, var(--bg) 88%, transparent); backdrop-filter:blur(12px); color:var(--ink) !important;
+             box-shadow:0 1px 0 color-mix(in oklab, var(--ink) 10%, transparent); }
+.top.solid .btn { background:var(--acc) !important; color:var(--bg) !important; }
+@media (max-width:700px){ .top nav { display:none; } }
+
+/* botón principal: WhatsApp */
+.btn { display:inline-flex; align-items:center; gap:.55rem; padding:.95rem 1.4rem; border-radius:999px; background:var(--acc);
+       color:var(--bg); font-weight:650; text-decoration:none; transition:translate .2s, box-shadow .2s; }
+.btn:hover { translate:0 -2px; box-shadow:0 10px 24px -12px var(--acc); }
+.btn.sec { background:transparent; color:var(--ink); box-shadow:inset 0 0 0 1.5px currentColor; }
+.btn svg { width:18px; height:18px; }
+
+/* escena 3D pegada mientras se scrollea */
+.fx { height:320vh; }
+.fx .sticky { position:sticky; top:0; height:100vh; overflow:hidden; }
+.fx canvas { position:absolute; inset:0; width:100%; height:100%; display:block; }
+.fx .over { position:absolute; inset:0; pointer-events:none; }
+.fx .over a, .fx .over button { pointer-events:auto; }
+.prog { height:2px; background:color-mix(in oklab, currentColor 18%, transparent); border-radius:2px; overflow:hidden; width:160px; }
+.prog::after { content:""; display:block; height:100%; width:calc(var(--p, 0) * 100%); background:var(--acc); }
+
+/* lugar reservado para una foto real del cliente (no se inventan fotos) */
+.foto { position:relative; border-radius:var(--r); border:1.5px dashed color-mix(in oklab, var(--ink) 30%, transparent);
+        background:repeating-linear-gradient(135deg, color-mix(in oklab, var(--ink) 4%, transparent) 0 10px, transparent 10px 20px);
+        display:grid; place-items:end start; padding:1rem; min-height:220px; overflow:hidden; }
+.foto::after { content:"Foto: " attr(data-foto); font:500 .78rem/1.3 "JetBrains Mono", monospace; color:var(--muted); max-width:30ch; }
+.foto img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+
+/* aparecer */
+.rv { opacity:0; translate:0 18px; transition:opacity .6s cubic-bezier(.2,.7,.2,1) var(--d,0ms), translate .6s cubic-bezier(.2,.7,.2,1) var(--d,0ms); }
+.rv.in { opacity:1; translate:0 0; }
+
+/* celu: barra fija abajo con la acción principal */
+.barra { display:none; }
+@media (max-width:700px){
+  .barra { display:flex; position:fixed; inset:auto .7rem .7rem; z-index:30; gap:.5rem; }
+  .barra .btn { flex:1; justify-content:center; }
+  body { padding-bottom:4.5rem; }
+}
+footer.pie { padding:3rem 0 4rem; font-size:.85rem; color:var(--muted); }
+footer.pie .wrap { display:flex; flex-wrap:wrap; gap:1rem 2rem; justify-content:space-between; }
+.demo-tag { font:500 .72rem/1 "JetBrains Mono", monospace; opacity:.6; }
+@media (prefers-reduced-motion: reduce){ .rv { opacity:1; translate:none; transition:none; } }

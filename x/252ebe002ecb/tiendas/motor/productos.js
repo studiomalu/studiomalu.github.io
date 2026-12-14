@@ -1,0 +1,267 @@
+// Datos de ejemplo (catálogo público de FL Imports, 24 productos). En una tienda real esto viene de la base.
+const PRODUCTOS = [
+{
+"id": 1,
+"marca": "Valentino",
+"nombre": "Uomo Born in Roma Intense",
+"tipo": "Eau de Parfum",
+"ml": "100 ml",
+"genero": "Masculino",
+"precio": 290000,
+"img": "../../comun/productos/p1.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 2,
+"marca": "Valentino",
+"nombre": "Uomo Born in Roma",
+"tipo": "Eau de Toilette",
+"ml": "100 ml",
+"genero": "Masculino",
+"precio": 260000,
+"img": "../../comun/productos/p2.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 3,
+"marca": "Valentino",
+"nombre": "Uomo Born in Roma Yellow Dream",
+"tipo": "Eau de Toilette",
+"ml": "100 ml",
+"genero": "Masculino",
+"precio": 260000,
+"img": "../../comun/productos/p3.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 4,
+"marca": "Valentino",
+"nombre": "Uomo Born in Roma Green Stravaganza",
+"tipo": "Eau de Toilette",
+"ml": "100 ml",
+"genero": "Masculino",
+"precio": 250000,
+"img": "../../comun/productos/p4.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 5,
+"marca": "Valentino",
+"nombre": "Donna Born in Roma Coral Fantasy",
+"tipo": "Eau de Parfum",
+"ml": "100 ml",
+"genero": "Femenino",
+"precio": 290000,
+"img": "../../comun/productos/p5.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 6,
+"marca": "Valentino",
+"nombre": "Donna Born in Roma Green Stravaganza",
+"tipo": "Eau de Parfum",
+"ml": "100 ml",
+"genero": "Femenino",
+"precio": 290000,
+"img": "../../comun/productos/p6.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 7,
+"marca": "Jean Paul Gaultier",
+"nombre": "Le Male",
+"tipo": "Eau de Toilette",
+"ml": "125 ml",
+"genero": "Masculino",
+"precio": 220000,
+"img": "../../comun/productos/p7.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 9,
+"marca": "Jean Paul Gaultier",
+"nombre": "Le Beau",
+"tipo": "Eau de Toilette",
+"ml": "125 ml",
+"genero": "Masculino",
+"precio": 230000,
+"img": "../../comun/productos/p9.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 11,
+"marca": "Jean Paul Gaultier",
+"nombre": "Le Male Le Parfum",
+"tipo": "Parfum",
+"ml": "125 ml",
+"genero": "Masculino",
+"precio": 230000,
+"img": "../../comun/productos/p11.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 12,
+"marca": "Jean Paul Gaultier",
+"nombre": "Le Beau Le Parfum",
+"tipo": "Parfum",
+"ml": "125 ml",
+"genero": "Masculino",
+"precio": 250000,
+"img": "../../comun/productos/p12.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 13,
+"marca": "Jean Paul Gaultier",
+"nombre": "Le Male Elixir",
+"tipo": "Parfum",
+"ml": "125 ml",
+"genero": "Masculino",
+"precio": 270000,
+"img": "../../comun/productos/p13.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 14,
+"marca": "Jean Paul Gaultier",
+"nombre": "Le Beau Paradise Garden",
+"tipo": "Eau de Parfum",
+"ml": "125 ml",
+"genero": "Masculino",
+"precio": 230000,
+"img": "../../comun/productos/p14.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 15,
+"marca": "Jean Paul Gaultier",
+"nombre": "La Belle",
+"tipo": "Eau de Parfum",
+"ml": "100 ml",
+"genero": "Femenino",
+"precio": 230000,
+"img": "../../comun/productos/p15.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 16,
+"marca": "Jean Paul Gaultier",
+"nombre": "Classique",
+"tipo": "Eau de Toilette",
+"ml": "100 ml",
+"genero": "Femenino",
+"precio": 230000,
+"img": "../../comun/productos/p16.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 17,
+"marca": "Jean Paul Gaultier",
+"nombre": "Divine",
+"tipo": "Eau de Parfum",
+"ml": "100 ml",
+"genero": "Femenino",
+"precio": 270000,
+"img": "../../comun/productos/p17.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 18,
+"marca": "Jean Paul Gaultier",
+"nombre": "La Belle Paradise Garden",
+"tipo": "Eau de Parfum",
+"ml": "100 ml",
+"genero": "Femenino",
+"precio": 270000,
+"img": "../../comun/productos/p18.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 19,
+"marca": "Jean Paul Gaultier",
+"nombre": "Gaultier Divine Le Parfum",
+"tipo": "Parfum",
+"ml": "100 ml",
+"genero": "Femenino",
+"precio": 270000,
+"img": "../../comun/productos/p19.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 20,
+"marca": "Jean Paul Gaultier",
+"nombre": "Gaultier Divine Couture",
+"tipo": "Eau de Parfum",
+"ml": "100 ml",
+"genero": "Femenino",
+"precio": 280000,
+"img": "../../comun/productos/p20.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 21,
+"marca": "Jean Paul Gaultier",
+"nombre": "Scandal Pour Homme Intense",
+"tipo": "Eau de Parfum",
+"ml": "100 ml",
+"genero": "Masculino",
+"precio": 250000,
+"img": "../../comun/productos/p21.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 22,
+"marca": "Jean Paul Gaultier",
+"nombre": "Scandal Pour Homme Elixir",
+"tipo": "Parfum",
+"ml": "100 ml",
+"genero": "Masculino",
+"precio": 230000,
+"img": "../../comun/productos/p22.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 23,
+"marca": "Jean Paul Gaultier",
+"nombre": "Scandal Pour Homme Absolu",
+"tipo": "Parfum",
+"ml": "100 ml",
+"genero": "Masculino",
+"precio": 250000,
+"img": "../../comun/productos/p23.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 24,
+"marca": "Jean Paul Gaultier",
+"nombre": "Scandal",
+"tipo": "Eau de Parfum",
+"ml": "80 ml",
+"genero": "Femenino",
+"precio": 230000,
+"img": "../../comun/productos/p24.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 25,
+"marca": "Jean Paul Gaultier",
+"nombre": "Scandal Elixir",
+"tipo": "Parfum",
+"ml": "80 ml",
+"genero": "Femenino",
+"precio": 250000,
+"img": "../../comun/productos/p25.jpg",
+"nota": "Original, con caja sellada y factura."
+},
+{
+"id": 29,
+"marca": "Giorgio Armani",
+"nombre": "Acqua di Gio",
+"tipo": "Eau de Toilette",
+"ml": "100 ml",
+"genero": "Masculino",
+"precio": 260000,
+"img": "../../comun/productos/p29.jpg",
+"nota": "Original, con caja sellada y factura."
+}
+];

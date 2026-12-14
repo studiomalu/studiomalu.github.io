@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Taller Bianchi · Mecánica general y escáner en Lanús</title>
+<meta name="description" content="Mecánica general, diagnóstico con escáner, frenos y service. Sacá turno con tu patente. Lanús, provincia de Buenos Aires.">
+<link rel="stylesheet" href="../comun/base.css">
+<link rel="stylesheet" href="../comun/v2.css">
+<style>
+  :root { --bg:#111315; --ink:#e9e6df; --acc:#ffb81c; --fd:"Archivo", system-ui, sans-serif; --fb:"Inter Tight", system-ui, sans-serif; --r:4px; }
+  h1, h2 { font-weight:800; letter-spacing:-.04em; text-transform:uppercase; }
+  .top .marca { font:800 1rem/1 var(--fd); text-transform:uppercase; }
+  .top .btn { padding:.6rem 1.1rem; font-size:.86rem; color:#111; }
+  #hero { height:220vh; }
+  #hero .sticky { position:sticky; top:0; height:100vh; overflow:hidden; }
+  #hero canvas { position:absolute; inset:0; width:100%; height:100%; }
+  #hero .over { position:absolute; inset:0; display:grid; align-content:end; padding:0 clamp(1.1rem,4vw,3rem) 2.4rem; pointer-events:none; }
+  #hero h1 { font-size:clamp(3rem, 10vw, 10rem); line-height:.85; text-shadow:0 0 30px #111315; }
+  #hero h1 span { color:var(--acc); }
+  .term { font:500 .8rem/1.6 "JetBrains Mono", monospace; color:var(--acc); margin-top:1.4rem; text-shadow:0 0 10px #111315; }
+  .ba { height:min(80vh, 680px); border-radius:var(--r); }
+  .ba .tag { font:600 .72rem/1 "JetBrains Mono", monospace; letter-spacing:.08em; }
+  .servicios { display:grid; grid-template-columns:repeat(4,1fr); border-top:1px solid #e9e6df26; }
+  .servicios div { padding:1.6rem 1.4rem 1.6rem 0; border-bottom:1px solid #e9e6df26; }
+  .servicios b { display:block; font:800 1.2rem/1.1 var(--fd); text-transform:uppercase; margin:.6rem 0 .4rem; }
+  .servicios p { color:var(--muted); font-size:.92rem; }
+  .turno { display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,6vw,5rem); align-items:center; }
+  .turno img { border-radius:var(--r); width:100%; aspect-ratio:4/3; object-fit:cover; filter:grayscale(.3) contrast(1.05); }
+  form.t { display:grid; gap:.8rem; margin-top:1.6rem; }
+  form.t label { display:grid; gap:.35rem; font:600 .72rem/1 "JetBrains Mono", monospace; letter-spacing:.1em; text-transform:uppercase; color:var(--muted); }
+  form.t :is(input, select) { font:inherit; font-size:1rem; color:var(--ink); background:#1b1e21; border:1px solid #e9e6df2e; border-radius:var(--r); padding:.9rem 1rem; }
+  #patente { font:700 1.5rem/1 "JetBrains Mono", monospace; letter-spacing:.2em; text-transform:uppercase; background:#fff; color:#111; border:3px solid #111; outline:2px solid #fff; }
+  #pat-ok { font:500 .8rem/1 "JetBrains Mono", monospace; min-height:1em; }
+  @media (max-width:800px){ .servicios { grid-template-columns:1fr 1fr; } .turno { grid-template-columns:1fr; } }
+</style>
+<script src="../comun/fx2.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="marca" href="#">Taller Bianchi</a>
+  <nav><a href="#diagnostico">Diagnóstico</a><a href="#servicios">Servicios</a><a href="#turno">Turnos</a></nav>
+  <a class="btn" href="#turno">Sacar turno</a>
+</header>
+
+<section id="hero"><div class="sticky">
+  <canvas id="ascii" aria-label="Motor dibujado con caracteres"></canvas>
+  <div class="over">
+    <h1>Escuchamos<br>lo que tu auto <span>no dice.</span></h1>
+    <p class="term" id="term">&gt; escaneando...</p>
+  </div>
+</div></section>
+
+<section id="diagnostico" class="pad"><div class="wrap">
+  <p class="eyebrow">Diagnóstico</p>
+  <h2 class="rv" style="margin:.8rem 0 1.8rem;font-size:clamp(2.2rem,5vw,4.4rem)">Lo que ve el escáner.<br>Lo que ves vos.</h2>
+  <div class="ba" id="ba">
+    <div class="ba-a"><canvas id="ascii2"></canvas></div>
+    <div class="ba-b"><img src="img/motor.jpg" alt="Motor de un auto con el capó abierto"></div>
+    <span class="tag" style="left:1rem">ESCÁNER</span><span class="tag" style="right:1rem">TU MOTOR</span>
+    <button class="ba-h" aria-label="Mover el divisor (flechas izquierda y derecha)"></button>
+  </div>
+  <p class="mono" style="margin-top:1rem;color:var(--muted)">Arrastrá el divisor</p>
+</div></section>
+
+<section id="servicios" class="pad" style="padding-top:0"><div class="wrap">
+  <div class="servicios">
+    <div class="rv"><span class="mono" style="color:var(--acc)">01</span><b>Escáner</b><p>Leemos los códigos de falla y te explicamos qué significan.</p></div>
+    <div class="rv" style="--d:80ms"><span class="mono" style="color:var(--acc)">02</span><b>Service</b><p>Aceite, filtros y revisión de 30 puntos.</p></div>
+    <div class="rv" style="--d:160ms"><span class="mono" style="color:var(--acc)">03</span><b>Frenos</b><p>Pastillas, discos y líquido. Te mostramos lo que cambiamos.</p></div>
+    <div class="rv" style="--d:240ms"><span class="mono" style="color:var(--acc)">04</span><b>Tren delantero</b><p>Alineación, balanceo y amortiguadores.</p></div>
+  </div>
+</div></section>
+
+<section id="turno" class="pad" style="padding-top:0"><div class="wrap turno">
+  <img src="img/mecanico.jpg" alt="Mecánico trabajando en una rueda" loading="lazy">
+  <div>
+    <p class="eyebrow">Turnos</p>
+    <h2 class="rv" style="margin-top:.8rem;font-size:clamp(2.2rem,4.6vw,3.8rem)">Poné tu patente y elegí el día.</h2>
+    <form class="t" id="form-t">
+      <label>Patente<input id="patente" name="patente" required maxlength="9" placeholder="AB 123 CD" autocomplete="off"></label>
+      <span id="pat-ok"></span>
+      <label>Qué le pasa<select name="motivo"><option>Service</option><option>Luz de check encendida</option><option>Ruido al frenar</option><option>No arranca</option><option>Otro</option></select></label>
+      <label>Día<select name="dia" id="dia"></select></label>
+      <button class="btn" style="justify-content:center;border:0;cursor:pointer;font:inherit;font-weight:700;color:#111">Pedir turno por WhatsApp</button>
+    </form>
+  </div>
+</div></section>
+
+<footer class="pie"><div class="wrap"><span>Taller Bianchi · Av. Hipólito Yrigoyen 4000, Lanús (dirección de ejemplo) · Lun a vie 8 a 18</span><span class="demo-tag">Demo de Studio malu · negocio de ejemplo</span><p class="creditos" id="creditos" style="flex-basis:100%"></p></div></footer>
+<div class="barra"><a class="btn" href="#turno" style="color:#111">Sacar turno</a></div>
+
+<script>
+  const $ = id => document.getElementById(id);
+  // ASCII de una foto real del motor; se revela de arriba hacia abajo y una línea de escaneo la recorre
+  FX2.asciiFoto($('ascii'), 'img/motor.jpg', { cell: 10, contraste: 1.5 });
+  FX2.asciiFoto($('ascii2'), 'img/motor.jpg', { cell: 8, contraste: 1.5 });
+  FX2.antesDespues($('ba'), .5);
+  const lineas = ['> escaneando...', '> P0300 fallo de encendido aleatorio', '> P0171 mezcla pobre banco 1', '> diagnóstico listo: 2 códigos'];
+  let i = 0; setInterval(() => { $('term').textContent = lineas[i = (i + 1) % lineas.length]; }, 1800);
+  // patente: formato viejo (ABC 123) o Mercosur (AB 123 CD)
+  $('patente').addEventListener('input', e => { const v = e.target.value.toUpperCase().replace(/[^A-Z0-9]/g, '');
+    const ok = /^[A-Z]{3}\d{3}$/.test(v) || /^[A-Z]{2}\d{3}[A-Z]{2}$/.test(v);
+    $('pat-ok').textContent = !v ? '' : ok ? '✓ patente válida' : 'Formato: ABC 123 o AB 123 CD'; $('pat-ok').style.color = ok ? '#7ad07a' : 'var(--muted)';
+    e.target.setCustomValidity(ok ? '' : 'Revisá la patente'); });
+  const dias = ['domingo','lunes','martes','miércoles','jueves','viernes','sábado'];
+  for (let d = 1, n = 0; n < 6; d++) { const f = new Date(); f.setDate(f.getDate() + d); if (f.getDay() === 0 || f.getDay() === 6) continue;
+    const o = document.createElement('option'); o.textContent = `${dias[f.getDay()]} ${f.getDate()}/${f.getMonth() + 1}`; $('dia').append(o); n++; }
+  $('form-t').addEventListener('submit', e => { e.preventDefault(); const f = new FormData(e.target);
+    const txt = `Hola Taller Bianchi, quiero un turno para el ${f.get('dia')}. Patente ${f.get('patente').toUpperCase()}. Motivo: ${f.get('motivo')}.`;
+    open('https://wa.me/5491100000000?text=' + encodeURIComponent(txt), '_blank', 'noopener'); });
+  FX2.aparecer(); FX2.barra(); FX2.creditos($('creditos'));
+</script>
+</body>
+</html>

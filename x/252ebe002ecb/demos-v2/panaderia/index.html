@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: blob:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; font-src 'self' data:; connect-src 'self'; base-uri 'self'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panadería La Espiga · Pan de masa madre y facturas en Flores</title>
+<meta name="description" content="Pan de masa madre, medialunas de manteca y facturas que salen del horno a horario. Encargos por WhatsApp. Flores, CABA.">
+<link rel="stylesheet" href="../comun/base.css">
+<link rel="stylesheet" href="../comun/v2.css">
+<style>
+  :root { --bg:#f6efe2; --ink:#3a2414; --acc:#b8641f; --crema:#fbf6ec; --fd:"Fraunces", Georgia, serif; --fb:"Figtree", system-ui, sans-serif; --r:18px;
+          --ease:cubic-bezier(.23,1,.32,1); }
+  h1, h2 { font-weight:500; letter-spacing:-.025em; }
+  h1 em, h2 em { font-style:italic; color:var(--acc); font-weight:400; }
+  .top .marca { font-style:italic; font-weight:500; font-size:1.35rem; }
+  .top .btn { padding:.6rem 1.1rem; font-size:.88rem; }
+  html[data-banner="b"] .top:not(.solid) { color:#fff; }
+  html[data-banner="b"] .top:not(.solid) .btn { background:#fbf6ec; color:var(--ink); }
+  .chip-hornada { display:inline-flex; align-items:center; gap:.6rem; padding:.55rem .95rem; border-radius:999px; background:#fff; color:var(--ink); font-size:.92rem;
+    box-shadow:0 10px 30px -18px #3a241480; }
+  .chip-hornada i { width:8px; height:8px; border-radius:50%; background:#e0602a; box-shadow:0 0 0 4px #e0602a33; animation:late 2s var(--ease) infinite; }
+  @keyframes late { 50% { box-shadow:0 0 0 7px #e0602a11; } }
+
+  /* ---------- Banners sobrios (A, B, C) ---------- */
+  .hb-a { height:100svh; min-height:640px; display:grid; grid-template-columns:1fr 1.7fr; }
+  .hb-a .txt { padding:7rem clamp(1.4rem,4vw,3.6rem) 3.4rem; display:grid; align-content:end; justify-items:start; gap:1.4rem; }
+  .hb-a h1 { font-size:clamp(3rem,5.2vw,5.6rem); line-height:.92; }
+  .hb-a p.lead { color:#6b5442; max-width:34ch; }
+  .hb-a figure { margin:0; position:relative; overflow:hidden; }
+  .hb-a figure img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; transition:scale 1.2s var(--ease); }
+  .hb-a figcaption { position:absolute; left:14px; bottom:14px; background:#fffdf8; color:var(--ink); font-size:.85rem; font-weight:600; padding:.45rem .8rem; border-radius:999px; display:flex; gap:.6rem; }
+  .hb-a figcaption b { font:500 .95rem/1.2 var(--fd); color:var(--acc); }
+  .hb-a .pan-hero img { object-position:62% 50%; }
+  @media (hover:hover) and (pointer:fine){ .hb-a figure:hover img { scale:1.05; } }
+  .hb-b { height:88svh; min-height:560px; overflow:hidden; color:#fff; }
+  .hb-b > img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; filter:brightness(.8) saturate(1.05); }
+  .hb-b::after { content:""; position:absolute; inset:0; background:linear-gradient(180deg,#1c120b55,transparent 30%,transparent 45%,#1c120bd9); }
+  .hb-b .over { position:absolute; z-index:2; inset:auto 0 0; padding:0 clamp(1.4rem,5vw,4.5rem) 3.2rem; display:grid; gap:1.2rem; max-width:900px; }
+  .hb-b h1 { font-size:clamp(3.2rem,6.4vw,6rem); line-height:.95; }
+  .hb-b h1 em { color:#f2c38b; }
+  .acc { display:flex; gap:.7rem; flex-wrap:wrap; align-items:center; }
+  .acc .btn.linea { margin:0; }
+  .btn.linea { background:transparent; color:inherit; box-shadow:inset 0 0 0 1.5px currentColor; }
+
+  /* ---------- Hornadas ---------- */
+  .hornada { background:#fff; border-radius:var(--r); padding:clamp(1.4rem,3vw,2.4rem); display:grid; grid-template-columns:auto 1fr; gap:clamp(1.2rem,4vw,3rem); align-items:center; }
+  .reloj { font:500 clamp(3.4rem,8vw,6rem)/1 var(--fd); font-variant-numeric:tabular-nums; color:var(--acc); }
+  .hornada h3 { font:500 clamp(1.6rem,3vw,2.2rem)/1.1 var(--fd); }
+  .linea { display:flex; gap:.4rem; margin-top:1.2rem; flex-wrap:wrap; }
+  .linea span { font-size:.82rem; padding:.35rem .7rem; border-radius:999px; background:#3a24140f; }
+  .linea span.ya { opacity:.4; text-decoration:line-through; } .linea span.prox { background:var(--acc); color:#fff; }
+
+  /* ---------- Lo que sale del horno ---------- */
+  .cab { display:flex; justify-content:space-between; align-items:end; gap:1.5rem; flex-wrap:wrap; margin-bottom:2.2rem; }
+  .cab h2 { font-size:clamp(2.4rem,5vw,4.2rem); line-height:.95; max-width:14ch; }
+  .horno { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .pan { background:var(--crema); border-radius:var(--r); overflow:hidden; display:flex; flex-direction:column; transition:translate .4s var(--ease), box-shadow .4s var(--ease); }
+  .pan .ft { overflow:hidden; aspect-ratio:4/5; position:relative; }
+  .pan img { width:100%; height:100%; object-fit:cover; transition:scale .7s var(--ease); }
+  .pan .tag { position:absolute; top:12px; left:12px; background:#fffdf8; color:var(--ink); font-size:.78rem; font-weight:600; padding:.35rem .65rem; border-radius:999px; }
+  .pan .cuerpo { padding:1.1rem 1.2rem 1.3rem; display:grid; gap:.4rem; }
+  .pan h3 { font:500 1.55rem/1.05 var(--fd); }
+  .pan p { color:#6b5442; font-size:.95rem; }
+  .pan .pie-pan { display:flex; justify-content:space-between; align-items:center; margin-top:.5rem; }
+  .pan .precio { font:500 1.3rem/1 var(--fd); }
+  .pan .mini-btn { font-size:.85rem; font-weight:600; text-decoration:none; padding:.55rem .9rem; border-radius:999px; background:var(--ink); color:var(--bg); transition:scale .16s var(--ease); }
+  .pan .mini-btn:active { scale:.97; }
+  @media (hover:hover) and (pointer:fine){ .pan:hover { translate:0 -6px; box-shadow:0 30px 50px -34px #3a2414aa; } .pan:hover img { scale:1.06; } }
+  .pan.grande { grid-column:span 2; flex-direction:row; }
+  .pan.grande .ft { aspect-ratio:auto; flex:1.3; }
+  .pan.grande .cuerpo { flex:1; align-content:end; padding:2rem; }
+  .pan.grande h3 { font-size:2.4rem; }
+
+  /* ---------- La miga ---------- */
+  .miga { display:grid; grid-template-columns:1.2fr 1fr; gap:0; border-radius:var(--r); overflow:hidden; background:#2a1a0f; color:#f6efe2; }
+  .miga figure { margin:0; position:relative; min-height:520px; }
+  .miga figure img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; }
+  .miga .txt { padding:clamp(2rem,5vw,4rem); display:grid; align-content:center; gap:1.4rem; }
+  .miga h2 em { color:#f2c38b; }
+  .datos { display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; border-top:1px solid #f6efe222; padding-top:1.4rem; }
+  .datos b { display:block; font:500 2.4rem/1 var(--fd); color:#f2c38b; }
+  .datos span { font-size:.85rem; opacity:.75; }
+
+  /* ---------- Proceso ---------- */
+  .proceso { display:grid; grid-template-columns:repeat(3,1fr); gap:18px; }
+  .paso figure { margin:0; overflow:hidden; border-radius:var(--r); aspect-ratio:3/4; }
+  .paso img { width:100%; height:100%; object-fit:cover; }
+  .paso h3 { font:500 1.5rem/1.1 var(--fd); margin-top:1rem; }
+  .paso p { color:#6b5442; margin-top:.4rem; }
+  .paso .n { font:italic 500 1rem/1 var(--fd); color:var(--acc); }
+
+  /* ---------- Pizarra ---------- */
+  .pizarra { background:#22302a; color:#efeadf; border-radius:10px; padding:clamp(1.6rem,4vw,3rem); border:14px solid #7a5534; box-shadow:inset 0 0 80px #0006; }
+  .pizarra h2 { font:600 clamp(2.4rem,5vw,3.6rem)/1 "Caveat", cursive; margin-bottom:1.4rem; }
+  .pizarra ul { list-style:none; columns:2 280px; column-gap:3rem; font-family:"Caveat", cursive; }
+  .pizarra li { display:flex; justify-content:space-between; gap:1rem; font-size:1.65rem; line-height:1.15; padding:.35rem 0; break-inside:avoid; border-bottom:1px dashed #efeadf33; }
+  .pizarra li small { font-size:1.15rem; opacity:.7; }
+
+  /* ---------- Encargos ---------- */
+  .encargo { display:grid; grid-template-columns:1fr 1fr; gap:clamp(2rem,5vw,4rem); align-items:center; }
+  .encargo img { width:100%; aspect-ratio:1; object-fit:cover; border-radius:var(--r); }
+  .opciones { display:flex; flex-wrap:wrap; gap:.5rem; margin:1.4rem 0; }
+  .opciones button { font:inherit; font-size:.92rem; padding:.6rem 1rem; border-radius:999px; border:1.5px solid #3a241433; background:transparent; color:var(--ink); cursor:pointer;
+    transition:background-color .2s, color .2s, scale .16s var(--ease); }
+  .opciones button:active { scale:.96; }
+  .opciones button[aria-pressed="true"] { background:var(--ink); color:var(--bg); border-color:var(--ink); }
+
+  @media (max-width:900px){
+    .hb-a, .miga, .encargo { grid-template-columns:1fr; }
+    .hb-a { height:auto; min-height:0; } .hb-a .pan-hero { min-height:52vh; order:-1; } .hb-a .txt { padding-top:2rem; }
+    .horno, .proceso { grid-template-columns:1fr 1fr; }
+    .pan.grande { grid-column:span 2; flex-direction:column; } .pan.grande .ft { aspect-ratio:16/10; }
+    .hornada { grid-template-columns:1fr; } .miga figure { min-height:320px; }
+  }
+  @media (max-width:560px){ .horno, .proceso { grid-template-columns:1fr; } .pan.grande { grid-column:auto; } .datos b { font-size:1.8rem; } }
+  @media (prefers-reduced-motion: reduce){ .chip-hornada i { animation:none; } }
+</style>
+<script src="../comun/fx2.js"></script>
+</head>
+<body>
+<header class="top">
+  <a class="marca" href="#">La Espiga</a>
+  <nav><a href="#horno">Productos</a><a href="#hornadas">Hornadas</a><a href="#encargos">Encargos</a></nav>
+  <a class="btn" href="https://wa.me/5491100000000?text=Hola%20La%20Espiga%2C%20quiero%20encargar">Encargar</a>
+</header>
+
+<section id="hero" class="hero-v">
+  <!-- A · boutique: de punta a punta, texto + hogaza con rebanadas untadas (una sola foto) -->
+  <div class="hb hb-a" data-v="a">
+    <div class="txt">
+      <span class="chip-hornada"><i></i><span class="prox-txt">Próxima hornada</span></span>
+      <h1>Pan de verdad,<br><em>sale calentito.</em></h1>
+      <p class="lead">Masa madre de 30 años, manteca de verdad y horno a la vista. Todos los días desde las 7.</p>
+      <div class="acc"><a class="btn" href="#horno">Ver qué hay hoy</a><a class="btn linea" href="#encargos">Encargar</a></div>
+    </div>
+    <figure class="pan-hero"><img src="img/hogaza-mermelada.jpg" alt="Hogaza de masa madre con rebanadas untadas con queso crema y mermelada de arándanos" fetchpriority="high">
+      <figcaption>Hogaza de masa madre <b>$ 6.800 / kg</b></figcaption></figure>
+  </div>
+  <!-- B · foto plena: medialunas, título abajo -->
+  <div class="hb hb-b" data-v="b" hidden>
+    <img src="img/medialunas.jpg" alt="Medialunas de manteca con jugo de naranja">
+    <div class="over">
+      <span class="chip-hornada" style="justify-self:start"><i></i><span class="prox-txt">Próxima hornada</span></span>
+      <h1>Medialunas de manteca,<br><em>recién salidas.</em></h1>
+      <div class="acc"><a class="btn" href="#horno">Ver qué hay hoy</a><a class="btn linea" href="#encargos">Encargar</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="horno" class="pad"><div class="wrap">
+  <div class="cab">
+    <div><p class="eyebrow">Lo que sale del horno</p><h2 class="rv" style="margin-top:.8rem">Todo hecho acá, <em>todos los días.</em></h2></div>
+    <p class="lead" style="max-width:34ch">Si algo se termina, lo avisamos en el estado de WhatsApp. Precios de ejemplo.</p>
+  </div>
+  <div class="horno">
+    <article class="pan grande rv">
+      <div class="ft"><img src="img/hogaza-tabla.jpg" alt="Hogaza de masa madre cortada" loading="lazy"><span class="tag">La de siempre</span></div>
+      <div class="cuerpo"><h3>Hogaza de masa madre</h3><p>Corteza que cruje, miga húmeda y con agujeros. 48 horas de fermentación lenta.</p>
+        <div class="pie-pan"><span class="precio">$ 6.800 / kg</span><a class="mini-btn" href="https://wa.me/5491100000000?text=Hola%20La%20Espiga%2C%20quiero%20encargar%20hogaza">Encargar</a></div></div>
+    </article>
+    <article class="pan rv">
+      <div class="ft"><img src="img/bandeja.jpg" alt="Bandeja de medialunas recién horneadas" loading="lazy"><span class="tag">7:30 y 17 h</span></div>
+      <div class="cuerpo"><h3>Medialunas de manteca</h3><p>Hojaldre de 27 capas, almíbar justo.</p>
+        <div class="pie-pan"><span class="precio">$ 9.600 / doc.</span><a class="mini-btn" href="https://wa.me/5491100000000?text=Hola%20La%20Espiga%2C%20quiero%20medialunas">Encargar</a></div></div>
+    </article>
+    <article class="pan rv">
+      <div class="ft"><img src="img/baguettes.jpg" alt="Flautas en bolsa de papel" loading="lazy"></div>
+      <div class="cuerpo"><h3>Flautas</h3><p>Finitas, crocantes, para el mate de la tarde.</p>
+        <div class="pie-pan"><span class="precio">$ 3.900 / kg</span><a class="mini-btn" href="https://wa.me/5491100000000?text=Hola%20La%20Espiga%2C%20quiero%20flautas">Encargar</a></div></div>
+    </article>
+    <article class="pan rv">
+      <div class="ft"><img src="img/rosquitas.jpg" alt="Rosquitas con semillas" loading="lazy"><span class="tag">Nuevo</span></div>
+      <div class="cuerpo"><h3>Rosquitas con semillas</h3><p>Sésamo tostado y un toque de sal.</p>
+        <div class="pie-pan"><span class="precio">$ 1.100 c/u</span><a class="mini-btn" href="https://wa.me/5491100000000?text=Hola%20La%20Espiga%2C%20quiero%20rosquitas">Encargar</a></div></div>
+    </article>
+    <article class="pan rv">
+      <div class="ft"><img src="img/bollos.jpg" alt="Bollos dulces" loading="lazy"></div>
+      <div class="cuerpo"><h3>Bollos dulces</h3><p>Con costra de azúcar, como los de antes.</p>
+        <div class="pie-pan"><span class="precio">$ 1.200 c/u</span><a class="mini-btn" href="https://wa.me/5491100000000?text=Hola%20La%20Espiga%2C%20quiero%20bollos">Encargar</a></div></div>
+    </article>
+  </div>
+</div></section>
+
+<section class="pad" style="padding-top:0"><div class="wrap">
+  <div class="miga rv">
+    <figure><img src="img/miga.jpg" alt="Pan abierto mostrando la miga" loading="lazy"></figure>
+    <div class="txt">
+      <p class="eyebrow" style="color:#f2c38b">La miga</p>
+      <h2>Lo bueno <em>no se apura.</em></h2>
+      <p style="opacity:.8">La masa madre la alimentamos todos los días desde 1996. Harina de molino chico, agua, sal y tiempo. Por eso dura tres días sin ponerse dura.</p>
+      <div class="datos"><div><b>30</b><span>años de masa madre</span></div><div><b>48 h</b><span>de fermentación</span></div><div><b>4</b><span>ingredientes</span></div></div>
+    </div>
+  </div>
+</div></section>
+
+<section id="hornadas" class="pad" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Hornadas de hoy</p>
+  <h2 class="rv" style="font-size:clamp(2.2rem,5vw,4rem);margin:.6rem 0 2rem">Vení cuando <em>sale caliente.</em></h2>
+  <div class="hornada rv">
+    <div class="reloj" id="reloj">--:--</div>
+    <div><p style="color:var(--muted)" id="falta">Próxima hornada</p><h3 id="que">—</h3><div class="linea" id="linea"></div></div>
+  </div>
+</div></section>
+
+<section class="pad" style="padding-top:0"><div class="wrap">
+  <p class="eyebrow">Cómo lo hacemos</p>
+  <h2 class="rv" style="margin:.6rem 0 2rem">De la mesa <em>al mostrador.</em></h2>
+  <div class="proceso">
+    <div class="paso rv"><figure><img src="img/manos-masa.jpg" alt="Manos cortando masa" loading="lazy"></figure><span class="n">1 · 5:00 h</span><h3>Se arma a mano</h3><p>Cortamos y formamos cada pieza en la mesa de madera.</p></div>
+    <div class="paso rv" style="--d:80ms"><figure><img src="img/manteca.jpg" alt="Manteca y harina" loading="lazy"></figure><span class="n">2 · 6:00 h</span><h3>Manteca de verdad</h3><p>Nada de margarina: por eso las medialunas huelen así.</p></div>
+    <div class="paso rv" style="--d:160ms"><figure><img src="img/manos-panes.jpg" alt="Manos sosteniendo panes recién horneados" loading="lazy"></figure><span class="n">3 · 7:00 h</span><h3>Sale del horno</h3><p>Y va directo al mostrador, todavía tibio.</p></div>
+  </div>
+</div></section>
+
+<section id="precios" class="pad" style="padding-top:0"><div class="wrap">
+  <div class="pizarra rv">
+    <h2>Hoy en el mostrador</h2>
+    <ul>
+      <li><span>Pan de masa madre <small>el kilo</small></span><span>$ 6.800</span></li>
+      <li><span>Flautas <small>el kilo</small></span><span>$ 3.900</span></li>
+      <li><span>Medialunas de manteca <small>docena</small></span><span>$ 9.600</span></li>
+      <li><span>Facturas surtidas <small>docena</small></span><span>$ 10.800</span></li>
+      <li><span>Chipá <small>100 g</small></span><span>$ 2.400</span></li>
+      <li><span>Bizcochitos de grasa <small>¼ kg</small></span><span>$ 3.200</span></li>
+    </ul>
+    <p style="font:1.2rem 'Caveat',cursive;opacity:.6;margin-top:1rem">Precios de ejemplo</p>
+  </div>
+</div></section>
+
+<section id="encargos" class="pad" style="padding-top:0"><div class="wrap encargo">
+  <img class="rv" src="img/mostrador.jpg" alt="Mostrador con facturas y panes" loading="lazy">
+  <div>
+    <p class="eyebrow">Encargos</p>
+    <h2 class="rv" style="margin-top:.8rem">¿Cumple, reunión <em>o desayuno?</em></h2>
+    <p class="lead" style="margin-top:1rem">Elegí qué necesitás y te contestamos por WhatsApp con el precio. Encargos con 24 h de anticipación.</p>
+    <div class="opciones" role="group" aria-label="Qué querés encargar">
+      <button type="button" aria-pressed="true">Docenas de facturas</button><button type="button">Pan para un evento</button>
+      <button type="button">Torta de cumpleaños</button><button type="button">Desayuno para regalar</button><button type="button">Sándwiches de miga</button>
+    </div>
+    <a class="btn" id="encargar" href="#">Pedir precio por WhatsApp</a>
+  </div>
+</div></section>
+
+<footer class="pie"><div class="wrap"><span>Panadería La Espiga · Av. Avellaneda 3000 (dirección de ejemplo) · Todos los días 7 a 13:30 y 16:30 a 20:30</span><span class="demo-tag">Demo de Studio malu · negocio de ejemplo</span><p class="creditos" id="creditos" style="flex-basis:100%"></p></div></footer>
+<div class="barra"><a class="btn" href="https://wa.me/5491100000000?text=Hola%20La%20Espiga">Encargar por WhatsApp</a></div>
+
+<script>
+  const hornadas = [['07:00', 'Pan de masa madre y flautas'], ['07:30', 'Medialunas y facturas'], ['11:00', 'Flautas'], ['17:00', 'Pan y facturas de la tarde'], ['18:30', 'Chipá']];
+  const $ = id => document.getElementById(id);
+  function proxima() {
+    const now = new Date(), m = now.getHours() * 60 + now.getMinutes();
+    const mins = hornadas.map(([h]) => { const [a, b] = h.split(':'); return +a * 60 + +b; });
+    let i = mins.findIndex(x => x > m); const manana = i < 0; if (manana) i = 0;
+    return { i, m, mins, manana, falta: mins[i] - m + (manana ? 1440 : 0) };
+  }
+  function tic() {
+    const { i, m, mins, manana, falta } = proxima();
+    $('reloj').textContent = hornadas[i][0]; $('que').textContent = hornadas[i][1];
+    const cuando = manana ? 'mañana ' + hornadas[i][0] : falta < 60 ? `en ${falta} min` : `a las ${hornadas[i][0]}`;
+    $('falta').textContent = manana ? 'Mañana, primera hornada' : falta < 60 ? `Sale en ${falta} min` : `Sale en ${Math.floor(falta / 60)} h ${falta % 60} min`;
+    document.querySelectorAll('.prox-txt').forEach(e => { e.textContent = `${hornadas[i][1].split(' y ')[0]} · sale ${cuando}`; });
+    $('linea').replaceChildren(...hornadas.map(([h, q], j) => { const s = document.createElement('span'); s.textContent = h + ' · ' + q.split(' ')[0];
+      if (!manana && mins[j] <= m) s.className = 'ya'; if (j === i) s.className = 'prox'; return s; }));
+  }
+  tic(); setInterval(tic, 30000);
+  // encargos: elegir opción y armar el mensaje
+  const ops = document.querySelectorAll('.opciones button');
+  const armar = () => { const sel = [...ops].find(b => b.getAttribute('aria-pressed') === 'true');
+    $('encargar').href = 'https://wa.me/5491100000000?text=' + encodeURIComponent(`Hola La Espiga! Quiero encargar: ${sel ? sel.textContent : ''}. ¿Me pasan precio?`); };
+  ops.forEach(b => b.addEventListener('click', () => { ops.forEach(o => o.setAttribute('aria-pressed', o === b)); armar(); }));
+  armar();
+  FX2.aparecer(); FX2.barra(); FX2.creditos($('creditos'));
+</script>
+<script src="../comun/banners.js"></script>
+</body>
+</html>
