@@ -7,7 +7,7 @@ window.SM = {
       items: ['8 posteos al mes', '2 historias por semana', 'Calendario del mes para aprobar', 'Diseño con tu marca'] },
     { nombre: 'Crecimiento', para: 'Para sumar seguidores y consultas.', precio: '$280.000', posts: 12, reels: 4, top: true,
       redes: 'Instagram, Facebook y TikTok',
-      items: ['12 posteos + 4 reels al mes', 'Historias 3 veces por semana', 'Respondemos mensajes y comentarios', 'Informe mensual simple'] },
+      items: ['12 posteos + 4 reels al mes', 'Historias 3 veces por semana', 'Informe mensual simple'] },
     { nombre: 'Marca completa', para: 'Para que las redes vendan.', precio: '$440.000', posts: 20, reels: 8,
       redes: 'Todas las redes que uses',
       items: ['20 posteos + 8 reels al mes', 'Historias todos los días', 'Publicidad paga (la pauta va aparte)', 'Mailing automático incluido'] }
