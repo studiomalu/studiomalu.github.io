@@ -3,7 +3,7 @@
   h += '<section id="redes" class="sm v3">' +
     '<div class="sm-wrap"><div class="sm-caja">';
   h += '<span class="sm-ceja">Nuevo en el estudio</span><h2>Redes, mails y portfolios.<br><span class="sm-resalte">De eso nos ocupamos.</span></h2>' +
-       '<p class="sm-sub">Community Manager para tus redes, mailing que sale solo y páginas para mostrar tu trabajo.</p>';
+       '<p class="sm-sub">Contenido para tus redes, mailing que sale solo y páginas para mostrar tu trabajo.</p>';
   h += '<div class="sm-tabs" role="tablist" aria-label="Servicios de redes">' +
        '<button role="tab" aria-selected="true" aria-controls="sm-p1" id="sm-t1">Redes sociales</button>' +
        '<button role="tab" aria-selected="false" aria-controls="sm-p2" id="sm-t2" tabindex="-1">Mailing</button>' +
@@ -17,7 +17,7 @@
   });
   h += '</div></div>';
   h += '<div class="sm-panel" role="tabpanel" id="sm-p2" aria-labelledby="sm-t2" hidden><div class="sm-mailbox"><div><h3>Mailing que sale solo.</h3>' +
-       '<p>Un bot manda los mails en el momento justo y nuestro Community Manager arma los textos y mira qué funciona. Vos no tocás nada.</p>' +
+       '<p>Un bot manda los mails en el momento justo y nuestro equipo arma los textos y mira qué funciona. Vos no tocás nada.</p>' +
        '<p><b>' + S.mailing.precio + '</b> · incluido en Marca completa</p>' +
        '<a class="sm-btn sm-btn--tinta" href="' + S.wa('Hola, me interesa el mailing automático') + '">Quiero sumarlo</a></div>' +
        '<div class="sm-pasos">' + S.mailing.pasos.map(function (p) { return '<div>' + p + '</div>'; }).join('') + '</div></div></div>';

@@ -47,8 +47,8 @@ window.SM.montar = function (html, alListo) {
 
 window.SM.equipo = function (claro) {
   return '<div class="sm-quienes' + (claro ? ' sm-quienes--claro' : '') + '">' +
-    '<span class="sm-caras"><img src="equipo/magali.jpg" alt=""><span class="sm-cm">CM</span><img class="sm-chica" src="equipo/matias.jpg" alt=""></span>' +
-    '<span>Lo hacen <b>Magali</b> (diseño) y <b>nuestro Community Manager</b>, con Matías.</span></div>';
+    '<span class="sm-caras"><img src="equipo/magali.jpg" alt=""><img class="sm-chica" src="equipo/matias.jpg" alt=""></span>' +
+    '<span>Lo hacen <b>Magali</b> (diseño) y <b>nuestro equipo de contenido</b>, con Matías.</span></div>';
 };
 
 window.SM.check = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg>';
