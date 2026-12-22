@@ -1,5 +1,6 @@
 /* El Señor Eléctrico · base compartida (web, manual y posteos) */
 @font-face{font-family:"Archivo";src:url("fuentes/archivo-latin-wdth-normal.woff2?v=2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Sora";src:url("fuentes/sora-latin-wght-normal.woff2") format("woff2");font-weight:100 800;font-display:swap}
 @font-face{font-family:"Inter Tight";src:url("fuentes/inter-tight-latin-wght-normal.woff2?v=2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"JBMono";src:url("fuentes/jetbrains-mono-latin-wght-normal.woff2") format("woff2");font-weight:100 800;font-display:swap}
 
@@ -8,7 +9,7 @@
   --cobre:#c8713c; --cobre-claro:#e7a06c; --cobre-osc:#8f4a22;
   --hueso:#f1ece3; --hueso-2:#e6dfd2; --niebla:#8b9097;
   --linea:rgba(241,236,227,.13); --linea-osc:rgba(18,20,23,.14);
-  --serif:"Archivo",system-ui,sans-serif; --sans:"Inter Tight",system-ui,sans-serif; --mono:"JBMono",ui-monospace,monospace;
+  --serif:"Sora",system-ui,sans-serif; --marca:"Archivo",system-ui,sans-serif; --sans:"Inter Tight",system-ui,sans-serif; --mono:"JBMono",ui-monospace,monospace;
   --ease-out:cubic-bezier(.23,1,.32,1); --ease-in-out:cubic-bezier(.77,0,.175,1);
 }
 *,*::before,*::after{box-sizing:border-box}
@@ -17,9 +18,9 @@ body{margin:0;font-family:var(--sans);font-size:17px;line-height:1.55;-webkit-fo
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 .mono{font-family:var(--mono);font-variant-numeric:tabular-nums;letter-spacing:.02em}
-.marca-nombre{font-family:var(--serif);font-weight:500;font-stretch:125%;text-transform:uppercase;letter-spacing:.16em;line-height:1.15}
+.marca-nombre{font-family:var(--marca);font-weight:500;font-stretch:125%;text-transform:uppercase;letter-spacing:.16em;line-height:1.15}
 .marca-nombre em{font-style:normal;color:var(--cobre)}
-h1 em,h2 em,h3 em{font-style:normal}
+em{font-style:normal}
 
 /* cinta de boceto */
 .cinta-boceto{margin:0;position:relative;z-index:60;background:var(--cobre);color:var(--grafito);font:600 12.5px/1.3 var(--mono);text-align:center;padding:7px 14px;letter-spacing:.03em}

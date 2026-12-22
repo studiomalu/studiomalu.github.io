@@ -11,7 +11,7 @@ body{background:#0c0d0f;color:var(--hueso)}
 
 /* posteo 4:5, todo en cqw para que escale igual en grilla y en grande */
 .post{position:relative;aspect-ratio:4/5;overflow:hidden;container-type:inline-size;background:var(--grafito)}
-.post h2{font-family:var(--serif);font-weight:300;font-stretch:112%;letter-spacing:-.015em;line-height:1.06;margin:0}
+.post h2{font-family:var(--serif);font-weight:300;letter-spacing:-.035em;line-height:1.06;margin:0}
 .post h2 em{font-style:normal}
 .post p{margin:0}
 .post img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
@@ -46,7 +46,7 @@ body{background:#0c0d0f;color:var(--hueso)}
 .p3-n span{font-size:5cqw}
 .p3-n b{font-size:14cqw;font-weight:400;letter-spacing:-.05em}
 .p3-n+.p3-n b{color:var(--hueso)}
-.p3-pie{font-family:var(--serif);font-weight:300;font-stretch:112%;font-size:8cqw;line-height:1.05;margin:5cqw 0 0!important}
+.p3-pie{font-family:var(--serif);font-weight:300;letter-spacing:-.03em;font-size:8cqw;line-height:1.05;margin:5cqw 0 0!important}
 .p3-pie em{color:var(--hueso)}
 
 /* 4 · auto disponible: foto + ficha */
