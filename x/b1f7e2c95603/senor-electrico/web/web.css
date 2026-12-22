@@ -37,12 +37,12 @@ h1 em,h2 em{color:var(--cobre-claro)}
 .confianza li::before{content:"";display:inline-block;width:14px;height:1px;background:var(--cobre);margin-right:9px;vertical-align:1px}
 
 /* la carga (momento wow) */
-.carga{height:190vh;position:relative;background:linear-gradient(var(--grafito),var(--grafito-2) 30%,var(--grafito-2) 70%,var(--grafito))}
+.carga{height:150vh;position:relative;background:linear-gradient(var(--grafito),var(--grafito-2) 30%,var(--grafito-2) 70%,var(--grafito))}
 .carga-fija{position:sticky;top:70px;height:calc(100svh - 70px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;column-gap:clamp(24px,6vw,96px);align-items:center;padding:clamp(20px,4vw,56px) clamp(18px,6vw,96px)}
 .carga-fija>.sobre{grid-column:1/-1}
 .bateria{grid-column:1;grid-row:2;display:flex;align-items:center;width:100%;max-width:520px;justify-self:end}
 .bateria-cuerpo{position:relative;flex:1;aspect-ratio:2.3;border:2px solid var(--hueso);border-radius:14px;padding:8px}
-.bateria-llenado{height:100%;width:calc(var(--q,0)*100%);border-radius:7px;background:linear-gradient(90deg,var(--cobre-osc),var(--cobre) 60%,var(--cobre-claro));box-shadow:0 0 40px rgba(200,113,60,.45);transition:width .25s var(--ease-out)}
+.bateria-llenado{height:100%;width:calc(var(--q,0)*100%);border-radius:7px;background:linear-gradient(90deg,var(--cobre-osc),var(--cobre) 60%,var(--cobre-claro));box-shadow:0 0 40px rgba(200,113,60,.45);transition:width .12s var(--ease-out)}
 .bateria-marcas{position:absolute;inset:9px;display:flex;justify-content:space-evenly;pointer-events:none}
 .bateria-marcas i{width:3px;background:var(--grafito-2)}
 .bateria-polo{width:16px;height:34%;background:var(--hueso);border-radius:0 7px 7px 0;margin-left:5px}
@@ -149,7 +149,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
   .hero-foto{left:0;top:0;translate:none;aspect-ratio:auto;bottom:auto;height:78vw}
   .hero-foto img{object-fit:cover;object-position:60% 50%;-webkit-mask-image:none;mask-image:none}
   .hero::before{background:linear-gradient(0deg,var(--grafito) 0%,var(--grafito) calc(100% - 78vw),rgba(18,20,23,0) calc(100% - 40vw))}
-  .carga{height:180vh}
+  .carga{height:145vh}
   .carga-fija{grid-template-columns:1fr;grid-template-rows:auto auto auto 1fr;align-content:start;gap:14px;padding-top:20px}
   .bateria,.carga-num{grid-column:1;justify-self:start}
   .bateria{grid-row:2;max-width:60%}

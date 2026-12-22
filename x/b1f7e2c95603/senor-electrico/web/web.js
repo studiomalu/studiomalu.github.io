@@ -17,8 +17,8 @@
     if(!carga) return;
     var r=carga.getBoundingClientRect();
     var recorrido=carga.offsetHeight-innerHeight;
-    // se llena rápido (~75 % de una pantalla de scroll), así no cansa
-    var q=Math.min(1,Math.max(0,-r.top/(recorrido*0.85)));
+    // se llena rápido (menos de media pantalla de scroll), así no cansa
+    var q=Math.min(1,Math.max(0,-r.top/(recorrido*0.8)));
     var n=Math.round(q*100);
     if(n===ultimo) return;
     ultimo=n;
