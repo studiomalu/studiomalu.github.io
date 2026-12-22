@@ -1,0 +1,35 @@
+@font-face{font-family:"Sora";src:url("../fuentes/sora-latin-wght-normal.woff2") format("woff2");font-weight:100 800;font-display:swap}
+@font-face{font-family:"Urbanist";src:url("../fuentes/urbanist-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Instrument Sans";src:url("../fuentes/instrument-sans-latin-wght-normal.woff2") format("woff2");font-weight:400 700;font-display:swap}
+
+body{background:var(--grafito);color:var(--hueso)}
+.cab{padding:48px clamp(20px,5vw,72px) 30px;border-bottom:1px solid var(--linea)}
+.cab .marca-nombre{font-size:clamp(18px,2vw,24px);margin:0 0 14px}
+.intro{font-size:13px;color:var(--niebla);margin:0;max-width:70ch}
+
+.op{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);grid-template-rows:auto auto;gap:14px;padding:56px clamp(20px,5vw,72px);border-bottom:1px solid var(--linea)}
+.op-cab{grid-column:1/-1;display:flex;gap:22px;align-items:flex-start}
+.letra{flex:none;width:56px;height:56px;display:grid;place-items:center;border:1px solid var(--cobre);color:var(--cobre-claro);font-size:15px;margin:0}
+.nombre{margin:0 0 4px;font-family:var(--sans);font-weight:500;font-size:22px;letter-spacing:-.01em}
+.por{margin:0;color:var(--niebla);font-size:15px;max-width:70ch}
+
+.panel{border-radius:3px;padding:clamp(26px,3.4vw,48px);display:flex;flex-direction:column;justify-content:flex-end}
+.osc{background:linear-gradient(160deg,var(--grafito-3),var(--grafito-2) 60%);border:1px solid var(--linea);min-height:340px}
+.cla{background:var(--hueso);color:var(--grafito)}
+.sobre{font-size:11px;text-transform:uppercase;letter-spacing:.24em;color:var(--cobre-claro);margin:0 0 18px}
+.titulo{margin:0;font-size:clamp(32px,3.8vw,56px);line-height:1.06}
+.titulo em{font-style:normal;color:var(--cobre-claro)}
+.cla .titulo em{color:var(--cobre)}
+.titulo.chico{font-size:clamp(26px,2.6vw,38px)}
+.texto{font-weight:300;color:#c9c4bb;margin:20px 0 0;max-width:46ch}
+.dato{font-size:13px;color:#4a4f56;margin:20px 0 0}
+
+/* las 3 opciones */
+.op-a .titulo{font-family:"Sora",sans-serif;font-weight:300;letter-spacing:-.035em}
+.op-b .titulo{font-family:"Urbanist",sans-serif;font-weight:300;letter-spacing:-.01em;line-height:1.02}
+.op-c .titulo{font-family:"Instrument Sans",sans-serif;font-weight:400;letter-spacing:-.035em}
+.op-x .titulo{font-family:"Archivo",sans-serif;font-weight:300;font-stretch:112%;letter-spacing:-.015em}
+.op-x{opacity:.6}
+.pie{padding:30px clamp(20px,5vw,72px);font-size:12px;color:var(--niebla)}
+
+@media (max-width:860px){.op{grid-template-columns:1fr}.osc{min-height:0}}
