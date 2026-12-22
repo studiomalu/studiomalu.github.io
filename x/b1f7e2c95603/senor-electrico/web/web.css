@@ -29,7 +29,7 @@ h1 em,h2 em{color:var(--cobre-claro)}
 .hero-foto img{width:100%;height:100%;object-fit:cover;animation:aparecer-foto 1.6s var(--ease-out) both}
 @keyframes aparecer-foto{from{opacity:0;scale:1.08}to{opacity:1;scale:1}}
 .hero-txt{position:relative;z-index:2;max-width:680px}
-.hero h1{font-size:clamp(38px,5vw,74px)}
+.hero h1{font-family:var(--marca);font-weight:400;font-stretch:125%;text-transform:uppercase;letter-spacing:.03em;line-height:1.12;font-size:clamp(28px,3.6vw,54px)}
 .bajada{font-size:clamp(16px,1.25vw,18px);color:#c9c4bb;font-weight:300;max-width:44ch;margin:26px 0 32px}
 .acciones{display:flex;flex-wrap:wrap;gap:12px}
 .acciones.centro{justify-content:center}
@@ -37,7 +37,7 @@ h1 em,h2 em{color:var(--cobre-claro)}
 .confianza li::before{content:"";display:inline-block;width:14px;height:1px;background:var(--cobre);margin-right:9px;vertical-align:1px}
 
 /* la carga (momento wow) */
-.carga{height:300vh;position:relative;background:linear-gradient(var(--grafito),var(--grafito-2) 30%,var(--grafito-2) 70%,var(--grafito))}
+.carga{height:190vh;position:relative;background:linear-gradient(var(--grafito),var(--grafito-2) 30%,var(--grafito-2) 70%,var(--grafito))}
 .carga-fija{position:sticky;top:70px;height:calc(100svh - 70px);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:auto 1fr auto;column-gap:clamp(24px,6vw,96px);align-items:center;padding:clamp(20px,4vw,56px) clamp(18px,6vw,96px)}
 .carga-fija>.sobre{grid-column:1/-1}
 .bateria{grid-column:1;grid-row:2;display:flex;align-items:center;width:100%;max-width:520px;justify-self:end}
@@ -149,7 +149,7 @@ input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;bac
   .hero-foto{left:0;top:0;translate:none;aspect-ratio:auto;bottom:auto;height:78vw}
   .hero-foto img{object-fit:cover;object-position:60% 50%;-webkit-mask-image:none;mask-image:none}
   .hero::before{background:linear-gradient(0deg,var(--grafito) 0%,var(--grafito) calc(100% - 78vw),rgba(18,20,23,0) calc(100% - 40vw))}
-  .carga{height:260vh}
+  .carga{height:180vh}
   .carga-fija{grid-template-columns:1fr;grid-template-rows:auto auto auto 1fr;align-content:start;gap:14px;padding-top:20px}
   .bateria,.carga-num{grid-column:1;justify-self:start}
   .bateria{grid-row:2;max-width:60%}
