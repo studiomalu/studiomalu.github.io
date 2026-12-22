@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'none'; font-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f1ece3">
+<title>Arquitectura de información · El Señor Eléctrico</title>
+<link rel="preload" href="../fuentes/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+<main class="doc">
+  <a class="volver" href="../">← Propuesta El Señor Eléctrico</a>
+  <p class="sobre">Studio malu · UX · Paso 1 de 2 · Diciembre 2026</p>
+  <h1>Arquitectura de <em>información</em></h1>
+  <p class="bajada">Qué contenido tiene la web, cómo se agrupa, cómo se llama cada cosa y por dónde se navega. Va antes del user flow: primero acordamos el mapa, después dibujamos los caminos sobre ese mapa.</p>
+  <ul class="indice">
+    <li><a href="#objetivos">1 · Objetivos</a></li>
+    <li><a href="#usuarios">2 · Usuarios</a></li>
+    <li><a href="#entradas">3 · Entradas</a></li>
+    <li><a href="#inventario">4 · Inventario</a></li>
+    <li><a href="#mapa">5 · Mapa del sitio</a></li>
+    <li><a href="#navegacion">6 · Navegación</a></li>
+    <li><a href="#etiquetas">7 · Etiquetas</a></li>
+    <li><a href="#jerarquia">8 · Jerarquía de la home</a></li>
+    <li><a href="#preguntas">9 · Preguntas al cliente</a></li>
+    <li><a href="../flujos/">Paso 2 · User flows →</a></li>
+  </ul>
+
+  <section id="objetivos">
+    <h2><span class="n">01</span>Objetivos: del negocio y de la persona</h2>
+    <p>La arquitectura de información se apoya en tres patas: el <b>contexto</b> (el negocio), el <b>contenido</b> y los <b>usuarios</b> (modelo de Rosenfeld y Morville). Todo lo que sigue sale de cruzar estas dos listas.</p>
+    <div class="grilla">
+      <div class="tarjeta"><span class="etq">Negocio</span>
+        <ul>
+          <li>Que la gente lo conozca <b>a él</b>, no a la agencia: marca personal.</li>
+          <li>Conseguir <b>consultas por WhatsApp</b> que terminen en test drive y venta.</li>
+          <li>Que su experiencia (años de oficio) se vea desde el primer segundo.</li>
+          <li>Que Instagram tenga a dónde mandar: la web como vidriera y respaldo.</li>
+        </ul></div>
+      <div class="tarjeta"><span class="etq cobre">Persona que entra</span>
+        <ul>
+          <li>Sacarse las dudas del eléctrico (autonomía, carga, service).</li>
+          <li>Saber si le conviene, con números.</li>
+          <li>Ver qué autos hay, con datos claros para comparar.</li>
+          <li>Confiar en quién se lo vende, y hablar con una persona sin llenar formularios.</li>
+        </ul></div>
+    </div>
+    <p class="chico">Dato que guía todo: en sitios de concesionarias la gente pasa 20 segundos o menos en la home durante toda la visita (Dealer.com UX Lab), y antes de comprar mira en promedio 4,5 sitios (Mouseflow). La home tiene que decir en un vistazo quién es, qué vende y cómo se le escribe, y las fichas tienen que servir para comparar.</p>
+  </section>
+
+  <section id="usuarios">
+    <h2><span class="n">02</span>Usuarios (arquetipos a validar)</h2>
+    <p>Son hipótesis armadas con lo que contó el cliente y con lo típico del rubro. Se confirman con él en la reunión y, cuando haya web en vivo, con datos de visitas.</p>
+    <div class="grilla">
+      <div class="tarjeta"><span class="etq">A · El que cambia</span>
+        <p class="cita">“Gasto una fortuna en nafta. ¿Me conviene pasarme?”</p>
+        <p>Tiene auto a nafta, está harto del gasto y nunca manejó un eléctrico.</p>
+        <p class="chico"><b>Necesita:</b> números de ahorro y respuestas a sus miedos. <b>Entra por:</b> Instagram o Google.</p></div>
+      <div class="tarjeta"><span class="etq">B · El que ya decidió</span>
+        <p class="cita">“Quiero un Dolphin. ¿Cuánto sale y cuándo lo veo?”</p>
+        <p>Ya investigó, sabe el modelo y está comparando quién le da mejor trato y precio.</p>
+        <p class="chico"><b>Necesita:</b> la ficha del auto, precio y test drive, rápido. <b>Entra por:</b> Google o Marketplace.</p></div>
+      <div class="tarjeta"><span class="etq">C · El que lo conoce</span>
+        <p class="cita">“Me pasaron tu contacto, me dijeron que sos de confianza.”</p>
+        <p>Ex cliente de la agencia o un referido. Lo busca a él, no a un auto en particular.</p>
+        <p class="chico"><b>Necesita:</b> comprobar que es él y escribirle. <b>Entra por:</b> un link de WhatsApp o su Instagram.</p></div>
+    </div>
+  </section>
+
+  <section id="entradas">
+    <h2><span class="n">03</span>Por dónde llegan (entradas)</h2>
+    <p>La entrada dice mucho de la intención. No todos aterrizan en la home: por eso cada sección y cada ficha tiene que tener contexto propio y un botón para escribir.</p>
+    <div class="tabla-env"><table>
+      <thead><tr><th>Entrada</th><th>Quién llega</th><th>Dónde aterriza</th><th>Qué tiene que ver primero</th></tr></thead>
+      <tbody>
+        <tr><td>Link en la bio de Instagram</td><td>A y C</td><td>Inicio</td><td>Quién es, la foto del auto y el botón de WhatsApp</td></tr>
+        <tr><td>Posteo de un auto disponible</td><td>B</td><td>Ficha del auto</td><td>Fotos, datos, precio o “consultar” y test drive</td></tr>
+        <tr><td>Google: “¿conviene un auto eléctrico?”</td><td>A</td><td>Preguntas o Ahorro</td><td>La respuesta y después los autos</td></tr>
+        <tr><td>Google: “BYD Dolphin precio”</td><td>B</td><td>Ficha del auto</td><td>Precio, disponibilidad y botón de consulta</td></tr>
+        <tr><td>Link pasado por WhatsApp (referido)</td><td>C</td><td>Inicio</td><td>Su cara, sus años y opiniones de clientes</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="inventario">
+    <h2><span class="n">04</span>Inventario de contenido</h2>
+    <p>Todo lo que tiene que existir, quién lo pone y en qué estado está hoy en el boceto.</p>
+    <div class="tabla-env"><table>
+      <thead><tr><th>Contenido</th><th>Para qué</th><th>Lo aporta</th><th>Estado</th></tr></thead>
+      <tbody>
+        <tr><td>Nombre, foto y años de experiencia</td><td>Confianza, marca personal</td><td>Cliente</td><td>Falta (marcado “[X]”)</td></tr>
+        <tr><td>Historia corta (de la agencia a su nombre)</td><td>Diferenciarse de una concesionaria</td><td>Cliente + Studio malu</td><td>Borrador hecho</td></tr>
+        <tr><td>Autos: fotos, autonomía, carga, precio o “consultar”</td><td>Comparar y decidir</td><td>Cliente</td><td>3 de ejemplo (BYD)</td></tr>
+        <tr><td>Dudas frecuentes (batería, carga, service, conviene)</td><td>Bajar el miedo al eléctrico</td><td>Studio malu, revisa el cliente</td><td>4 hechas</td></tr>
+        <tr><td>Calculadora nafta contra luz</td><td>Mostrar el ahorro con números</td><td>Studio malu</td><td>Hecha (valores de ejemplo)</td></tr>
+        <tr><td class="nuevo">Cómo es comprar con él (pasos)</td><td>Saber qué pasa después de escribir</td><td>Cliente + Studio malu</td><td class="nuevo">Nuevo: falta</td></tr>
+        <tr><td class="nuevo">Usado como parte de pago y financiación</td><td>La pregunta número uno antes de comprar</td><td>Cliente</td><td class="nuevo">Nuevo: falta confirmar</td></tr>
+        <tr><td>Entregas (fotos con clientes) y reseñas</td><td>Prueba social</td><td>Cliente</td><td>Espacio reservado</td></tr>
+        <tr><td>Contacto: WhatsApp, Instagram, zona y horarios</td><td>Escribirle</td><td>Cliente</td><td>WhatsApp genérico</td></tr>
+        <tr><td>Datos legales (CUIT, defensa del consumidor)</td><td>Obligatorio si vende al público</td><td>Cliente</td><td>Falta</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="mapa">
+    <h2><span class="n">05</span>Mapa del sitio</h2>
+    <p>Propuesta: <b>una home larga</b> (todo a un scroll, como el boceto) más una <b>ficha por auto</b>. Sirve para hoy, con pocos autos, y crece sin rehacer nada. Las ramas punteadas se suman cuando haya más stock o se quiera aparecer más en Google.</p>
+    <div class="mapa" role="img" aria-label="Mapa del sitio: Inicio con 8 secciones, fichas de autos y páginas de fase 2">
+      <span class="mapa-raiz">Sitio de El Señor Eléctrico</span>
+      <ul class="mapa-ramas">
+        <li><span class="nodo"><b>Inicio</b><span>una sola página con secciones</span></span>
+          <ul class="mapa-ramas">
+            <li><span class="nodo"><b>1 · Portada</b><span>quién es, el auto, WhatsApp</span><span class="ancla">#inicio</span></span></li>
+            <li><span class="nodo"><b>2 · Dudas del eléctrico</b><span>la batería que se carga</span><span class="ancla">#dudas</span></span></li>
+            <li><span class="nodo"><b>3 · Autos</b><span>tarjetas que llevan a cada ficha</span><span class="ancla">#autos</span></span></li>
+            <li><span class="nodo"><b>4 · Cuánto ahorrás</b><span>calculadora</span><span class="ancla">#ahorro</span></span></li>
+            <li><span class="nodo nuevo"><b>5 · Cómo comprás conmigo</b><span>4 pasos, usado y financiación</span><span class="ancla">#como-compro</span></span></li>
+            <li><span class="nodo"><b>6 · Entregas</b><span>fotos y reseñas</span><span class="ancla">#entregas</span></span></li>
+            <li><span class="nodo"><b>7 · Quién soy</b><span>historia y años de oficio</span><span class="ancla">#quien</span></span></li>
+            <li><span class="nodo"><b>8 · Contacto</b><span>WhatsApp, Instagram, zona, horarios</span><span class="ancla">#contacto</span></span></li>
+          </ul></li>
+        <li><span class="nodo nuevo"><b>Ficha de cada auto</b><span>/autos/dolphin · /autos/seal · …</span></span>
+          <ul class="mapa-ramas">
+            <li><span class="nodo"><b>Fotos · datos · precio o “consultar” · test drive</b><span>WhatsApp con el modelo ya escrito</span></span></li>
+          </ul></li>
+        <li><span class="nodo fase2"><b>Fase 2 · Todos los autos</b><span>filtros por precio y autonomía, cuando haya más de 6</span></span></li>
+        <li><span class="nodo fase2"><b>Fase 2 · Preguntas frecuentes</b><span>versión larga de las dudas, para Google</span></span></li>
+        <li><span class="nodo fase2"><b>Fase 2 · Vendé o entregá tu usado</b><span>si toma usados</span></span></li>
+      </ul>
+      <div class="leyenda"><span><i></i>Existe en el boceto</span><span><i class="nuevo"></i>Nuevo en esta propuesta</span><span><i class="fase2"></i>Para más adelante</span></div>
+    </div>
+    <h3>Por qué así</h3>
+    <ul>
+      <li><b>Pocos autos, poco contenido:</b> una sola página se recorre entera en el celu y no hace falta pensar dónde está cada cosa.</li>
+      <li><b>Fichas aparte:</b> son las que se comparten en Instagram y las que encuentra Google al buscar un modelo. Cada una tiene su link.</li>
+      <li><b>Orden de la home = orden de las dudas:</b> primero quién es, después “¿me sirve un eléctrico?”, recién después “¿cuál?” y “¿cuánto ahorro?”, y al final “¿cómo se compra?” y “¿es de fiar?”.</li>
+    </ul>
+  </section>
+
+  <section id="navegacion">
+    <h2><span class="n">06</span>Sistemas de navegación</h2>
+    <div class="grilla">
+      <div class="tarjeta"><span class="etq">Menú principal</span>
+        <p><b>Autos · Cómo comprar · Ahorro · Quién soy</b> + botón <b>Escribime</b>.</p>
+        <p class="chico">Cuatro opciones más el botón: menos de 5, fácil de leer de un vistazo. “Dudas” no va en el menú: se recorre al bajar.</p></div>
+      <div class="tarjeta"><span class="etq">Celular</span>
+        <p>Barra fija abajo con 2 acciones: <b>Ver autos</b> y <b>WhatsApp</b>. El menú se abre arriba con las mismas 4 opciones.</p>
+        <p class="chico">La acción principal siempre queda al alcance del pulgar.</p></div>
+      <div class="tarjeta"><span class="etq">Dentro de cada ficha</span>
+        <p>“← Todos los autos”, auto anterior / siguiente y el botón “Consultar este auto”.</p>
+        <p class="chico">Para el que entra directo a una ficha desde Instagram o Google.</p></div>
+      <div class="tarjeta"><span class="etq">Pie</span>
+        <p>WhatsApp, Instagram, zona de trabajo, horarios y datos legales.</p>
+        <p class="chico">Lo que se busca al final, cuando ya decidió escribir.</p></div>
+    </div>
+    <p class="chico">Sin chat automático ni ventanas emergentes: en webs de autos interrumpen más de lo que ayudan (Overfuel en el blog de Microsoft Clarity). El contacto es siempre WhatsApp con el mensaje ya escrito, sin formularios largos: en la etapa de averiguar, la gente no quiere dejar sus datos (Mouseflow).</p>
+  </section>
+
+  <section id="etiquetas">
+    <h2><span class="n">07</span>Etiquetas (cómo se llama cada cosa)</h2>
+    <p>Palabras del cliente, no de la agencia ni nuestras. Cortas y concretas; nada de “Recursos” o “Más info”.</p>
+    <div class="tabla-env"><table>
+      <thead><tr><th>Hoy en el boceto</th><th>Propuesta</th><th>Por qué</th></tr></thead>
+      <tbody>
+        <tr><td>Autos que conozco a fondo</td><td>Autos <span class="chico">(menú)</span> · se mantiene como título</td><td>En el menú, una palabra; el título conserva la voz de la marca</td></tr>
+        <tr><td>—</td><td class="nuevo">Cómo comprar</td><td>Lo que la gente busca: pasos, usado, financiación</td></tr>
+        <tr><td>Portfolio · Cada entrega…</td><td>Entregas</td><td>“Portfolio” es palabra de diseñadores; “entregas” es la del rubro</td></tr>
+        <tr><td>Ahorro</td><td>Ahorro <span class="chico">(menú)</span> · “¿Cuánto ahorrás?”</td><td>Funciona; el título como pregunta invita a usar la calculadora</td></tr>
+        <tr><td>Consultar precio y test drive →</td><td>Consultar este auto</td><td>Una sola acción clara; el mensaje de WhatsApp ya lleva el modelo</td></tr>
+        <tr><td>Escribime · Hablemos por WhatsApp</td><td>Escribime por WhatsApp</td><td>Dice qué pasa al tocar: se abre WhatsApp</td></tr>
+        <tr><td>Quién soy</td><td>Quién soy</td><td>Directo y personal, va con la marca</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <section id="jerarquia">
+    <h2><span class="n">08</span>Jerarquía de la home</h2>
+    <p>Qué tiene que lograr cada bloque, en orden. Es la base para el wireframe y para el user flow.</p>
+    <ol class="pila">
+      <li><b>Portada</b><span>En 5 segundos: quién es, “años vendiendo autos, ahora con nombre propio”, un auto real y el botón de WhatsApp.</span></li>
+      <li><b>Dudas del eléctrico</b><span>Las 4 preguntas que frenan la compra, contadas con la batería que se carga al bajar.</span></li>
+      <li><b>Autos</b><span>Tarjetas iguales: foto, autonomía, tiempo de carga, precio o “consultar”. Cada una lleva a su ficha.</span></li>
+      <li><b>Cuánto ahorrás</b><span>Calculadora con 2 datos (km por día y precio de la nafta) y el resultado a la vista.</span></li>
+      <li><b>Cómo comprás conmigo</b><span>Escribís → te asesoro → test drive → entrega. Con usado y financiación, si los ofrece.</span></li>
+      <li><b>Entregas</b><span>Fotos de clientes con su auto y reseñas reales. Sin inventar: si no hay, no va.</span></li>
+      <li><b>Quién soy</b><span>Foto, años en el rubro, por qué ahora trabaja por su cuenta.</span></li>
+      <li><b>Contacto</b><span>WhatsApp grande, Instagram, zona y horarios.</span></li>
+    </ol>
+  </section>
+
+  <section id="preguntas">
+    <h2><span class="n">09</span>Preguntas para el cliente (cambian el mapa)</h2>
+    <div class="grilla">
+      <div class="tarjeta"><h3>Stock</h3><p>¿Tiene autos propios o los consigue a pedido? ¿Solo BYD o varias marcas? ¿Solo eléctricos o también híbridos?</p><p class="chico">Define si hay “catálogo” o “te lo consigo”.</p></div>
+      <div class="tarjeta"><h3>Precio</h3><p>¿Publica precios o siempre “consultar”? ¿En pesos o en dólares?</p><p class="chico">Define qué muestra cada ficha.</p></div>
+      <div class="tarjeta"><h3>Usado y financiación</h3><p>¿Toma usados como parte de pago? ¿Trabaja con algún banco o financiera?</p><p class="chico">Si dice que sí, suma la sección y una página en la fase 2.</p></div>
+      <div class="tarjeta"><h3>Test drive y zona</h3><p>¿Dónde se hace el test drive? ¿Tiene showroom o va al domicilio? ¿Qué zona cubre?</p><p class="chico">Va en “Cómo comprar” y en el pie.</p></div>
+      <div class="tarjeta"><h3>Postventa</h3><p>¿Acompaña con el service, la garantía, la instalación del cargador en casa?</p><p class="chico">Es una de las 4 dudas: mejor con respuesta real.</p></div>
+      <div class="tarjeta"><h3>Identidad</h3><p>Nombre, cuántos años lleva, foto profesional, 2 o 3 clientes que den su opinión.</p><p class="chico">Completa la portada, “Quién soy” y “Entregas”.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2><span class="n">—</span>Cómo se hizo y fuentes</h2>
+    <p>Método: definir objetivos y usuarios, listar las entradas, hacer el inventario de contenido, agrupar, nombrar y armar la navegación. El mapa del sitio es una parte de la arquitectura de información, no toda (NN/g). Lo que falta validar con el cliente está en el punto 9.</p>
+    <ul class="fuentes">
+      <li>Rosenfeld, Morville y Arango, <i>Information Architecture for the Web and Beyond</i> (O’Reilly): contexto, contenido y usuarios; sistemas de organización, etiquetas y navegación.</li>
+      <li>Nielsen Norman Group, “Sitemaps and information architecture”: nngroup.com/articles/information-architecture-sitemaps</li>
+      <li>Dealer.com UX Lab, <i>Data That Drives Good Design</i>: visitas a la home de 20 segundos o menos.</li>
+      <li>Mouseflow, “How automotive websites can reduce friction”: 4,5 sitios antes de ir a la concesionaria; formularios que piden demasiado.</li>
+      <li>Microsoft Clarity blog, “5 browsing patterns of the modern mobile car shopper”: fotos reales para generar confianza; menos chats y ventanas emergentes.</li>
+      <li>Universidad de Yale, “Basic principles of information architecture”: menú principal corto, sin categorías “cajón de sastre”.</li>
+    </ul>
+  </section>
+
+  <p class="pie">Studio malu · Documento interno para la propuesta de El Señor Eléctrico · Paso siguiente: <a href="../flujos/">user flows</a></p>
+</main>
+</body>
+</html>

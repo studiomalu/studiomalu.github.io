@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'none'; font-src 'self'; connect-src 'none'; base-uri 'self'; form-action 'none'; frame-ancestors 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f1ece3">
+<title>User flows · El Señor Eléctrico</title>
+<link rel="preload" href="../fuentes/sora-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../base.css">
+<link rel="stylesheet" href="../arquitectura/docs.css">
+</head>
+<body>
+<main class="doc">
+  <a class="volver" href="../arquitectura/">← Arquitectura de información</a>
+  <p class="sobre">Studio malu · UX · Paso 2 de 2 · Diciembre 2026</p>
+  <h1>User <em>flows</em></h1>
+  <p class="bajada">Los caminos que hace cada tipo de persona sobre el mapa del sitio, desde que llega hasta que escribe por WhatsApp. Un flujo por objetivo, de arriba hacia abajo, con las decisiones y los puntos donde se puede ir.</p>
+  <ul class="indice">
+    <li><a href="#f1">Flujo 1 · Desde Instagram</a></li>
+    <li><a href="#f2">Flujo 2 · El que duda</a></li>
+    <li><a href="#f3">Flujo 3 · El que ya decidió</a></li>
+    <li><a href="#reglas">Reglas que salen de los flujos</a></li>
+  </ul>
+  <div class="notacion" aria-label="Referencias">
+    <span class="paso entrada"><small>Entrada</small>Dónde llega</span>
+    <span class="paso"><small>Pantalla</small>Lo que ve y hace</span>
+    <span class="paso decision"><small>Decisión</small>Lo que se pregunta</span>
+    <span class="paso sistema"><small>Sistema</small>Lo que hace la web</span>
+    <span class="paso fin"><small>Objetivo</small>Escribe por WhatsApp</span>
+  </div>
+
+  <section id="f1">
+    <h2><span class="n">Flujo 1 · Usuario C y A</span>Desde Instagram hasta el primer mensaje</h2>
+    <div class="flujo">
+      <div class="flujo-meta">
+        <div><b>Objetivo</b>Conocerlo y escribirle</div>
+        <div><b>Entrada</b>Link de la bio de Instagram</div>
+        <div><b>Éxito</b>Mensaje de WhatsApp enviado</div>
+        <div><b>Pantallas</b>Inicio (portada, quién soy, contacto)</div>
+      </div>
+      <ol class="pasos">
+        <li><div class="paso entrada"><small>Entrada</small>Ve un posteo y toca el link de la bio</div></li>
+        <li><div class="paso"><small>Inicio · Portada</small>Lee “Años vendiendo autos. Ahora, con nombre propio.” y ve un auto real</div></li>
+        <li><div class="paso decision"><small>Decisión</small>¿Es la persona que me recomendaron o que vi en Instagram?</div>
+          <div class="ramas">
+            <div class="rama"><b>Sí, lo reconoce</b>Toca “Escribime por WhatsApp” en la portada y salta al paso 6.</div>
+            <div class="rama"><b>No está seguro</b>Baja a “Quién soy” (menú o scroll).</div>
+          </div></li>
+        <li><div class="paso"><small>Quién soy · Entregas</small>Ve su foto, los años de oficio y fotos de clientes con su auto</div></li>
+        <li><div class="paso decision"><small>Decisión</small>¿Me da confianza?</div>
+          <div class="ramas">
+            <div class="rama"><b>Sí</b>Toca WhatsApp en la barra de abajo.</div>
+            <div class="rama salida"><b>Se va</b>Sin foto real ni opiniones no hay confianza: por eso no se publica sin esos datos.</div>
+          </div></li>
+        <li><div class="paso sistema"><small>Sistema</small>Abre WhatsApp con su número y el mensaje “Hola, te escribo desde tu web…”</div></li>
+        <li><div class="paso fin"><small>Objetivo</small>Envía el mensaje</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="f2">
+    <h2><span class="n">Flujo 2 · Usuario A</span>El que duda: “¿me conviene un eléctrico?”</h2>
+    <div class="flujo">
+      <div class="flujo-meta">
+        <div><b>Objetivo</b>Sacarse las dudas y ver si ahorra</div>
+        <div><b>Entrada</b>Google o un posteo de “mito contra realidad”</div>
+        <div><b>Éxito</b>Consulta por un auto con su número de ahorro en mente</div>
+        <div><b>Pantallas</b>Inicio (dudas, ahorro, autos) → ficha</div>
+      </div>
+      <ol class="pasos">
+        <li><div class="paso entrada"><small>Entrada</small>Busca “¿conviene un auto eléctrico en Argentina?” o toca un posteo</div></li>
+        <li><div class="paso"><small>Inicio · Dudas</small>Al bajar se carga la batería y van apareciendo las 4 respuestas: autonomía, carga, service y si conviene</div></li>
+        <li><div class="paso decision"><small>Decisión</small>¿Se me fueron los miedos?</div>
+          <div class="ramas">
+            <div class="rama"><b>Sí</b>Sigue bajando hasta “Cuánto ahorrás”.</div>
+            <div class="rama"><b>Le queda una duda</b>Toca “Preguntame lo que quieras” y abre WhatsApp con su duda: es una consulta igual.</div>
+          </div></li>
+        <li><div class="paso"><small>Cuánto ahorrás</small>Mueve los km por día y el precio de la nafta</div></li>
+        <li><div class="paso sistema"><small>Sistema</small>Muestra al instante el gasto mensual con nafta, con luz y la diferencia</div></li>
+        <li><div class="paso decision"><small>Decisión</small>¿La diferencia me cierra?</div>
+          <div class="ramas">
+            <div class="rama"><b>Sí</b>Toca “Ver qué auto me conviene” y baja a Autos.</div>
+            <div class="rama salida"><b>Se va</b>No le cierra hoy. Le queda el Instagram para seguirlo: el link está en esa sección.</div>
+          </div></li>
+        <li><div class="paso"><small>Autos → ficha</small>Elige el auto de su presupuesto y entra a su ficha</div></li>
+        <li><div class="paso sistema"><small>Sistema</small>Abre WhatsApp con “Hola, me interesa el BYD Dolphin. Hago unos 40 km por día…”</div></li>
+        <li><div class="paso fin"><small>Objetivo</small>Envía la consulta</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="f3">
+    <h2><span class="n">Flujo 3 · Usuario B</span>El que ya decidió: precio y test drive</h2>
+    <div class="flujo">
+      <div class="flujo-meta">
+        <div><b>Objetivo</b>Saber el precio y probar el auto</div>
+        <div><b>Entrada</b>Google “BYD Dolphin precio” o el posteo de un auto disponible</div>
+        <div><b>Éxito</b>Pide el test drive por WhatsApp</div>
+        <div><b>Pantallas</b>Ficha del auto → (opcional) Cómo comprar</div>
+      </div>
+      <ol class="pasos">
+        <li><div class="paso entrada"><small>Entrada</small>Llega directo a la ficha del Dolphin, sin pasar por la home</div></li>
+        <li><div class="paso"><small>Ficha del auto</small>Ve fotos, autonomía, tiempo de carga y precio (o “consultar”), y quién lo vende</div></li>
+        <li><div class="paso decision"><small>Decisión</small>¿Tengo un usado para entregar o necesito financiar?</div>
+          <div class="ramas">
+            <div class="rama"><b>Sí</b>Toca “Cómo comprar” y lee los pasos, el usado y la financiación.</div>
+            <div class="rama"><b>No</b>Sigue con el paso 5.</div>
+          </div></li>
+        <li><div class="paso"><small>Cómo comprar</small>Escribís → te asesoro → test drive → entrega. Vuelve a la ficha</div></li>
+        <li><div class="paso decision"><small>Decisión</small>¿Es este el auto o quiero comparar?</div>
+          <div class="ramas">
+            <div class="rama"><b>Comparar</b>Usa “auto anterior / siguiente” o “Todos los autos” y vuelve a una ficha.</div>
+            <div class="rama"><b>Es este</b>Toca “Consultar este auto”.</div>
+          </div></li>
+        <li><div class="paso sistema"><small>Sistema</small>Abre WhatsApp con “Hola, quiero coordinar un test drive del BYD Dolphin”</div></li>
+        <li><div class="paso fin"><small>Objetivo</small>Pide el test drive</div></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="reglas">
+    <h2><span class="n">—</span>Reglas que salen de los flujos</h2>
+    <div class="grilla">
+      <div class="tarjeta"><h3>WhatsApp en cada pantalla</h3><p>Portada, barra del celu, ficha y contacto. Nunca a más de un toque.</p></div>
+      <div class="tarjeta"><h3>El mensaje ya escrito</h3><p>Cambia según desde dónde se toca: el modelo del auto, la duda o el ahorro. Él sabe qué le preguntan antes de contestar.</p></div>
+      <div class="tarjeta"><h3>Fichas que se sostienen solas</h3><p>El flujo 3 nunca ve la home: cada ficha dice quién es él y cómo comprarle.</p></div>
+      <div class="tarjeta"><h3>Una salida suave</h3><p>Al que se va sin escribir se le deja el Instagram para seguirlo, no un formulario.</p></div>
+      <div class="tarjeta"><h3>Sin datos falsos</h3><p>Foto, reseñas y entregas reales o no se publican: son lo que decide el flujo 1.</p></div>
+      <div class="tarjeta"><h3>Para medir</h3><p>Contar los toques en WhatsApp por pantalla de origen. Así se sabe qué flujo vende más.</p></div>
+    </div>
+    <h3>Fuentes del método</h3>
+    <ul class="fuentes">
+      <li>Interaction Design Foundation, “User flows”: entradas, decisiones, respuestas del sistema y salidas.</li>
+      <li>UX Design Institute, “How to master the design of user flows”: un objetivo y una entrada por flujo, etiquetas cortas y un final claro.</li>
+      <li>Creately y Figma, guías de user flow: una sola dirección y pocas decisiones por diagrama.</li>
+      <li>Atlassian, “User flow”: diferencia entre user flow (objetivo) y task flow (tarea puntual).</li>
+    </ul>
+  </section>
+
+  <p class="pie">Studio malu · Documento interno para la propuesta de El Señor Eléctrico · Se apoya en la <a href="../arquitectura/">arquitectura de información</a></p>
+</main>
+</body>
+</html>
