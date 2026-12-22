@@ -1,6 +1,6 @@
 /* El Señor Eléctrico · base compartida (web, manual y posteos) */
-@font-face{font-family:"Archivo";src:url("fuentes/archivo-latin-wdth-normal.woff2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
-@font-face{font-family:"Inter Tight";src:url("fuentes/inter-tight-latin-wght-normal.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:"Archivo";src:url("fuentes/archivo-latin-wdth-normal.woff2?v=2") format("woff2");font-weight:100 900;font-stretch:62% 125%;font-display:swap}
+@font-face{font-family:"Inter Tight";src:url("fuentes/inter-tight-latin-wght-normal.woff2?v=2") format("woff2");font-weight:100 900;font-display:swap}
 @font-face{font-family:"JBMono";src:url("fuentes/jetbrains-mono-latin-wght-normal.woff2") format("woff2");font-weight:100 800;font-display:swap}
 
 :root{
